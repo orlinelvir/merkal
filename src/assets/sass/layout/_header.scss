@@ -713,18 +713,18 @@
 				display: block;
 				font-size: 15px;
 				font-size: calc-rem-value(15);
-				color: $white;
+				color: $heading-color;
 				font-weight: 600;
 
 				&:hover,
 				&.active {
-					color: $white;
+					color: $theme-primary-color;
 				}
 			}
 
 			>ul .sub-menu>li:last-child {
 				border-bottom: 0;
-				color: $white;
+				color: $heading-color;
 			}
 
 			>ul>li>.sub-menu a {
@@ -737,11 +737,11 @@
 
 			>ul .menu-item-has-children>a {
 				position: relative;
-				color: $white;
+				color: $heading-color;
 
 				&:hover,
 				&.active {
-					color: $white;
+					color: $theme-primary-color;
 				}
 
 				&:before {
@@ -764,7 +764,7 @@
 				}
 
 				&.rotate {
-					color: $white;
+					color: $heading-color;
 				}
 			}
 		}
@@ -892,7 +892,7 @@
 			z-index: 99;
 			background: none;
 			text-align: center;
-			color: $white;
+			color: $heading-color;
 			border: 0;
 			text-align: center;
 			margin-left: auto;
@@ -902,7 +902,7 @@
 			width: 40px;
 			height: 40px;
 			line-height: 40px;
-			border: 1px solid $white;
+			border: 1px solid $heading-color;
 		}
 
 		/* class for show hide navigation */
@@ -1213,4 +1213,60 @@
 	position: relative;
 	background-color: $card-bg-color;
 	border-radius: 24px;
+}
+
+/*--------------------------------------------------------------
+	Ajustes Merkal — menú más largo en español, botón "Quiero un local"
+	y colores de tema claro en el menú móvil.
+--------------------------------------------------------------*/
+@media (min-width: 992px) {
+	.wpo-site-header #navbar {
+		max-width: none;
+		width: fit-content;
+
+		.navbar-nav {
+			flex-wrap: nowrap;
+			justify-content: center;
+		}
+
+		>ul>li>a {
+			padding: 25px 22px;
+			white-space: nowrap;
+		}
+	}
+}
+
+@media (min-width: 992px) and (max-width: 1399px) {
+	.wpo-site-header #navbar>ul>li>a {
+		padding: 25px 14px;
+		font-size: 12px;
+	}
+}
+
+.wpo-site-header .header-right .header-cta {
+	margin-top: 0;
+	padding: 12px 28px;
+	white-space: nowrap;
+	text-transform: none;
+	font-weight: 600;
+
+	@media (max-width: 1199px) {
+		padding: 10px 18px;
+	}
+
+	@media (max-width: 575px) {
+		padding: 8px 12px;
+		font-size: 13px;
+	}
+}
+
+@media (max-width: 991px) {
+	.wpo-site-header .navbar-brand img {
+		max-width: 100%;
+		height: auto;
+	}
+
+	.wpo-site-header .header-right {
+		justify-content: flex-end;
+	}
 }

@@ -4,7 +4,7 @@
         <nav class="navigation navbar navbar-expand-lg navbar-light">
             <div class="container-fluid">
                 <div class="row align-items-center">
-                    <div class="col-lg-3 col-md-2 col-3 d-lg-none dl-block">
+                    <div class="col-lg-3 col-auto d-lg-none dl-block">
                         <div class="mobile-menu">
                             <button type="button" class="navbar-toggler open-btn">
                                 <span class="sr-only">Toggle navigation</span>
@@ -14,27 +14,27 @@
                             </button>
                         </div>
                     </div>
-                    <div class="col-lg-3 col-md-6 col-6">
+                    <div class="col-lg-3 col">
                         <div class="navbar-header">
                             <a class="navbar-brand" href="/index.html">
                                 <img src="/assets/images/logo.svg" alt="MERKAL — Mercado Gastronómico">
                             </a>
                         </div>
                     </div>
-                    <div class="col-lg-6 col-md-1 col-1">
+                    <div class="col-lg-6 col-auto px-0">
                         <div id="navbar" class="collapse navbar-collapse navigation-holder">
                             <button class="menu-close"><i class="ti-close"></i></button>
                             <ul class="nav navbar-nav mb-2 mb-lg-0">
                                 <li><a class="{{ 'active' if pageId == 'inicio' }}" href="/index.html">Inicio</a></li>
                                 <li><a class="{{ 'active' if pageId == 'nosotros' }}" href="/nosotros.html">Nosotros</a></li>
                                 <li><a class="{{ 'active' if pageId == 'locales' }}" href="/locales.html">Locales</a></li>
-                                <li><a class="{{ 'active' if pageId == 'inicio' }}" href="/index.html#comunidad">Comunidad</a></li>
+                                <li><a href="/index.html#comunidad">Comunidad</a></li>
                                 <li><a class="{{ 'active' if pageId == 'aplicar' }}" href="/aplicar.html#contacto">Contacto</a></li>
                             </ul>
                         </div>
                         <!-- end of nav-collapse -->
                     </div>
-                    <div class="col-lg-3 col-md-3 col-2">
+                    <div class="col-lg-3 col-auto">
                         <div class="header-right">
                             <a href="/aplicar.html#formulario" class="btn-solid header-cta">Quiero un local</a>
                             <!-- NEW ICON -->

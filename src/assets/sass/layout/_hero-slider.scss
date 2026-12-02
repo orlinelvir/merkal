@@ -348,3 +348,67 @@
         }
     }
 }
+
+
+/* Ajuste Merkal: el titular es una frase (no una sola palabra como "Bycol"),
+   así que se reduce la escala y la foto va en el flujo, debajo del titular. */
+.wpo-hero-static {
+    display: flex;
+    flex-direction: column;
+    padding-bottom: 40px;
+
+    .container-fluid,
+    .wpo-hero-wrap,
+    .hero-all-item {
+        display: contents;
+    }
+
+    .hero-all-item .hero-top {
+        order: 1;
+        padding: 0 20px;
+
+        h1 {
+            font-size: clamp(40px, 8vw, 128px);
+            line-height: 95%;
+            max-width: 1250px;
+        }
+    }
+
+    .hero-image {
+        order: 2;
+        position: relative;
+        top: auto;
+        left: auto;
+        transform: none;
+        width: 100%;
+        max-width: 640px;
+        margin: 40px auto 0;
+        padding: 0 20px;
+
+        img {
+            width: 100%;
+            height: auto;
+            border-radius: 24px;
+            display: block;
+        }
+    }
+
+    .hero-all-item .hero-middle {
+        order: 3;
+        padding: 40px;
+        border-bottom: 1px solid $border-color;
+
+        @media (max-width: 575px) {
+            padding: 30px 20px 20px;
+        }
+    }
+
+    .hero-all-item .hero-bottom {
+        order: 4;
+        padding: 30px 40px 0;
+
+        @media (max-width: 575px) {
+            padding: 20px;
+        }
+    }
+}

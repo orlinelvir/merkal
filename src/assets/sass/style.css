@@ -1912,15 +1912,15 @@ img {
     display: block;
     font-size: 15px;
     font-size: 0.8333333333rem;
-    color: #fff;
+    color: #68611a;
     font-weight: 600;
   }
   .wpo-site-header #navbar > ul > li a:hover, .wpo-site-header #navbar > ul > li a.active {
-    color: #fff;
+    color: #9d5117;
   }
   .wpo-site-header #navbar > ul .sub-menu > li:last-child {
     border-bottom: 0;
-    color: #fff;
+    color: #68611a;
   }
   .wpo-site-header #navbar > ul > li > .sub-menu a {
     padding: 8px 15px 8px 45px;
@@ -1930,10 +1930,10 @@ img {
   }
   .wpo-site-header #navbar > ul .menu-item-has-children > a {
     position: relative;
-    color: #fff;
+    color: #68611a;
   }
   .wpo-site-header #navbar > ul .menu-item-has-children > a:hover, .wpo-site-header #navbar > ul .menu-item-has-children > a.active {
-    color: #fff;
+    color: #9d5117;
   }
   .wpo-site-header #navbar > ul .menu-item-has-children > a:before {
     font-family: "themify";
@@ -1959,7 +1959,7 @@ img {
     top: 29%;
   }
   .wpo-site-header #navbar > ul .menu-item-has-children > a.rotate {
-    color: #fff;
+    color: #68611a;
   }
 }
 .wpo-site-header {
@@ -2070,7 +2070,7 @@ img {
     z-index: 99;
     background: none;
     text-align: center;
-    color: #fff;
+    color: #68611a;
     border: 0;
     text-align: center;
     margin-left: auto;
@@ -2080,7 +2080,7 @@ img {
     width: 40px;
     height: 40px;
     line-height: 40px;
-    border: 1px solid #fff;
+    border: 1px solid #68611a;
   }
   .wpo-site-header {
     /* class for show hide navigation */
@@ -2351,6 +2351,58 @@ img {
   border-radius: 24px;
 }
 
+/*--------------------------------------------------------------
+	Ajustes Merkal — menú más largo en español, botón "Quiero un local"
+	y colores de tema claro en el menú móvil.
+--------------------------------------------------------------*/
+@media (min-width: 992px) {
+  .wpo-site-header #navbar {
+    max-width: none;
+    width: fit-content;
+  }
+  .wpo-site-header #navbar .navbar-nav {
+    flex-wrap: nowrap;
+    justify-content: center;
+  }
+  .wpo-site-header #navbar > ul > li > a {
+    padding: 25px 22px;
+    white-space: nowrap;
+  }
+}
+@media (min-width: 992px) and (max-width: 1399px) {
+  .wpo-site-header #navbar > ul > li > a {
+    padding: 25px 14px;
+    font-size: 12px;
+  }
+}
+.wpo-site-header .header-right .header-cta {
+  margin-top: 0;
+  padding: 12px 28px;
+  white-space: nowrap;
+  text-transform: none;
+  font-weight: 600;
+}
+@media (max-width: 1199px) {
+  .wpo-site-header .header-right .header-cta {
+    padding: 10px 18px;
+  }
+}
+@media (max-width: 575px) {
+  .wpo-site-header .header-right .header-cta {
+    padding: 8px 12px;
+    font-size: 13px;
+  }
+}
+
+@media (max-width: 991px) {
+  .wpo-site-header .navbar-brand img {
+    max-width: 100%;
+    height: auto;
+  }
+  .wpo-site-header .header-right {
+    justify-content: flex-end;
+  }
+}
 /*--------------------------------------------------------------
 3.0 Home Page One
 --------------------------------------------------------------*/
@@ -2695,14 +2747,70 @@ img {
   }
 }
 
+/* Ajuste Merkal: el titular es una frase (no una sola palabra como "Bycol"),
+   así que se reduce la escala y la foto va en el flujo, debajo del titular. */
+.wpo-hero-static {
+  display: flex;
+  flex-direction: column;
+  padding-bottom: 40px;
+}
+.wpo-hero-static .container-fluid,
+.wpo-hero-static .wpo-hero-wrap,
+.wpo-hero-static .hero-all-item {
+  display: contents;
+}
+.wpo-hero-static .hero-all-item .hero-top {
+  order: 1;
+  padding: 0 20px;
+}
+.wpo-hero-static .hero-all-item .hero-top h1 {
+  font-size: clamp(40px, 8vw, 128px);
+  line-height: 95%;
+  max-width: 1250px;
+}
+.wpo-hero-static .hero-image {
+  order: 2;
+  position: relative;
+  top: auto;
+  left: auto;
+  transform: none;
+  width: 100%;
+  max-width: 640px;
+  margin: 40px auto 0;
+  padding: 0 20px;
+}
+.wpo-hero-static .hero-image img {
+  width: 100%;
+  height: auto;
+  border-radius: 24px;
+  display: block;
+}
+.wpo-hero-static .hero-all-item .hero-middle {
+  order: 3;
+  padding: 40px;
+  border-bottom: 1px solid #e3d3b4;
+}
+@media (max-width: 575px) {
+  .wpo-hero-static .hero-all-item .hero-middle {
+    padding: 30px 20px 20px;
+  }
+}
+.wpo-hero-static .hero-all-item .hero-bottom {
+  order: 4;
+  padding: 30px 40px 0;
+}
+@media (max-width: 575px) {
+  .wpo-hero-static .hero-all-item .hero-bottom {
+    padding: 20px;
+  }
+}
+
 /*--------------------------------------------------------------
 4.0 Footer
 --------------------------------------------------------------*/
 /* wpo-site-footer */
 .wpo-site-footer {
-  background-image: url(../images/bg-shape.png);
-  background-repeat: no-repeat;
-  background-size: cover;
+  background-color: #68611a;
   margin: 0 10px;
   border-radius: 24px;
   padding-bottom: 50px;
@@ -2717,37 +2825,33 @@ img {
 }
 .wpo-site-footer p {
   margin: 0;
-  color: #3d3910;
+  color: #fff3df;
   font-weight: 400;
   font-size: 16px;
   line-height: 155%;
 }
 .wpo-site-footer li {
-  color: #fff;
+  color: #fff3df;
 }
 .wpo-site-footer .footer-logo {
   text-align: center;
   position: relative;
   z-index: 1;
 }
-.wpo-site-footer .footer-logo::before {
-  position: absolute;
-  content: "";
-  top: 0;
-  left: 50%;
-  transform: translateX(-50%);
-  width: 330px;
-  height: 55px;
-  background-image: url(../images/shape-4.png);
-  background-repeat: no-repeat;
-  background-size: cover;
-  z-index: -1;
+.wpo-site-footer .footer-logo a {
+  display: inline-block;
+  background: #fff3df;
+  border-radius: 16px;
+  padding: 14px 28px;
 }
-@media (max-width: 425px) {
-  .wpo-site-footer .footer-logo::before {
-    width: 275px;
-    height: 45px;
-  }
+.wpo-site-footer .footer-logo img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+.wpo-site-footer .footer-logo .footer-tagline {
+  margin: 24px auto 0;
+  max-width: 560px;
 }
 .wpo-site-footer .footer-text {
   max-width: 150px;
@@ -2819,7 +2923,7 @@ img {
   width: 100%;
   background: #282828;
   border: 1px solid rgba(255, 255, 255, 0.1019607843);
-  color: #3d3910;
+  color: #fff3df;
   font-weight: 400;
   font-size: 15px;
   line-height: 136%;
@@ -2830,23 +2934,23 @@ img {
   outline: 0;
 }
 .wpo-site-footer .newsletter .form-fild .fild::-webkit-input-placeholder {
-  color: #3d3910;
+  color: #fff3df;
 }
 .wpo-site-footer .newsletter .form-fild .fild::-moz-placeholder {
-  color: #3d3910;
+  color: #fff3df;
 }
 .wpo-site-footer .newsletter .form-fild .fild:-ms-input-placeholder {
-  color: #3d3910;
+  color: #fff3df;
 }
 .wpo-site-footer .newsletter .form-fild .fild:-moz-placeholder {
-  color: #3d3910;
+  color: #fff3df;
 }
 .wpo-site-footer .newsletter .form-fild button {
   position: absolute;
   right: 0;
   top: 0;
   text-align: center;
-  color: #fff;
+  color: #fff3df;
   display: block;
   border: 1px solid transparent;
   border-radius: 22px;
@@ -2870,7 +2974,7 @@ img {
 }
 .wpo-site-footer .widget-title h3 {
   margin: 0;
-  color: #fff;
+  color: #fff3df;
   font-weight: 600;
   font-size: 20px;
   line-height: 91%;
@@ -2882,8 +2986,8 @@ img {
 }
 .wpo-site-footer .footer-middle-item {
   padding: 60px 0;
-  border-top: 1px solid #e3d3b4;
-  border-bottom: 1px solid #e3d3b4;
+  border-top: 1px solid rgba(255, 243, 223, 0.3);
+  border-bottom: 1px solid rgba(255, 243, 223, 0.3);
 }
 @media (max-width: 991px) {
   .wpo-site-footer .footer-middle-item {
@@ -2918,7 +3022,7 @@ img {
   }
 }
 .wpo-site-footer .footer-link-widget ul li {
-  color: #fff;
+  color: #fff3df;
   font-family: "Baloo 2";
   font-weight: 600;
   font-size: 13px;
@@ -2927,12 +3031,12 @@ img {
   text-transform: uppercase;
 }
 .wpo-site-footer .footer-link-widget ul li a {
-  color: #fff;
+  color: #fff3df;
   transition: all ease-in-out 0.3s;
 }
 .wpo-site-footer .footer-link-widget ul li a:hover {
   text-decoration: underline;
-  color: #9d5117;
+  color: #fff3df;
 }
 .wpo-site-footer .footer-link-widget ul li + li {
   padding-top: 14px;
@@ -2953,7 +3057,7 @@ img {
 }
 .wpo-site-footer .footer-contact ul li {
   padding-bottom: 20px;
-  color: #fff;
+  color: #fff3df;
   font-weight: 600;
   font-size: 24px;
   line-height: 105%;
@@ -2967,7 +3071,7 @@ img {
 }
 .wpo-site-footer .footer-contact ul li:last-child {
   padding-bottom: 0;
-  color: #9d5117;
+  color: #fff3df;
 }
 @media (max-width: 991px) {
   .wpo-site-footer .social-link-widget {
@@ -2981,12 +3085,12 @@ img {
 .wpo-site-footer .social-link-widget .social-link li {
   padding: 0;
   padding-bottom: 20px;
-  color: #3d3910;
+  color: #fff3df;
   font-size: 18px;
   line-height: 105%;
 }
 .wpo-site-footer .social-link-widget .social-link li a {
-  color: #3d3910;
+  color: #fff3df;
 }
 .wpo-site-footer .footer-bottom {
   padding-top: 80px;
@@ -2998,6 +3102,13 @@ img {
 }
 .wpo-site-footer .footer-bottom img {
   width: 100%;
+}
+.wpo-site-footer .footer-bottom a {
+  color: #fff3df;
+  text-decoration: underline;
+}
+.wpo-site-footer .footer-bottom a:hover {
+  color: #fff;
 }
 
 .sticky-header {

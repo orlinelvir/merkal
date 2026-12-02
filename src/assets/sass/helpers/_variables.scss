@@ -1,0 +1,31 @@
+/*---------------------------
+	Fonts — Nura (heading) y Author (body), fuentes de marca.
+	Mientras no haya licencia: respaldo con Google Fonts.
+	Cuando lleguen los .woff2 reales: editar estas 2 líneas (@import + @font-face) y listo.
+----------------------------*/
+
+@import url('https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Inter+Tight:ital,wght@0,100..900;1,100..900&display=swap');
+
+// fonts
+$base-font-size: 18;
+$base-font: "Inter Tight"; // respaldo de Author
+$heading-font: "Baloo 2"; // respaldo de Nura — formas redondeadas, pesos 600/700 disponibles
+
+// color — paleta Merkal, tema claro (ver Brief de desarrollo web v2)
+$white: #fff; //
+$black: #000; //
+$body-color: #3d3910; // oliva profundo
+$dark-gray: #3d3910; // ya no hay grises propios; reutiliza $text-color
+$light: #e3d3b4; // reutiliza $border-color
+$small-black: #3d3910; // reutiliza $text-color
+
+$theme-primary-color: #9d5117; // canela — acento: enlaces, íconos, bordes de foco
+$theme-primary-color-s2: #8a2900; // rojo óxido — hover y active
+$body-bg-color: #fff3df; // crema — fondo general
+$section-bg-color: #f7e8cf; // crema 4% más oscuro — franjas alternas
+$section-bg-color-s2: #68611a; // oliva — bandas oscuras puntuales (Comunidad, CTA "Quiero un local")
+$card-bg-color: #ffffff; // tarjetas (+ borde $border-color)
+$text-color: #3d3910; // oliva profundo — párrafos
+$text-color-s2: #fff3df; // crema — texto sobre bandas oliva o rojo
+$heading-color: #68611a; // oliva — títulos h1–h6
+$border-color: #e3d3b4; // bordes de inputs, separadores

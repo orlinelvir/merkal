@@ -1,0 +1,55 @@
+.theme-btn,
+.theme-btn-s2 {
+	color: $heading-color;
+	display: inline-block;
+	-webkit-backface-visibility: hidden;
+	z-index: 1;
+	position: relative;
+	font-family: $heading-font;
+	font-weight: 600;
+	font-size: 16px;
+	line-height: 95%;
+	letter-spacing: 0.32px;
+	transition: all .5s ease-in-out;
+	background: transparent;
+	display: flex;
+	gap: 5px;
+
+	&:hover,
+	&:focus,
+	&:active {
+		color: $theme-primary-color-s2;
+	}
+
+
+	@include media-query(767px) {
+		font-size: 15px;
+	}
+}
+
+.theme-btn-s2 {
+	color: $theme-primary-color;
+}
+
+// Variante sólida (antes .view-cart-btn, usada en el mini-carrito eliminado).
+// Botones de alto compromiso: "Quiero un local", "Enviar solicitud".
+.btn-solid {
+	display: inline-block;
+	margin-top: 15px;
+	border-radius: 5px;
+	padding: 10px 45px;
+	background: $theme-primary-color;
+	color: $text-color-s2;
+	text-transform: capitalize;
+	transition: background-color .3s ease-in-out;
+
+	&::before {
+		display: none;
+	}
+
+	&:hover,
+	&:focus {
+		background-color: $theme-primary-color-s2;
+		color: $text-color-s2;
+	}
+}

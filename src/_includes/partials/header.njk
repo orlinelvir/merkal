@@ -1,0 +1,73 @@
+<!-- Header + nav + menú overlay. Escrito una sola vez para las 5 páginas (ver base.njk). -->
+<header id="header">
+    <div class="wpo-site-header">
+        <nav class="navigation navbar navbar-expand-lg navbar-light">
+            <div class="container-fluid">
+                <div class="row align-items-center">
+                    <div class="col-lg-3 col-md-2 col-3 d-lg-none dl-block">
+                        <div class="mobile-menu">
+                            <button type="button" class="navbar-toggler open-btn">
+                                <span class="sr-only">Toggle navigation</span>
+                                <span class="icon-bar first-angle"></span>
+                                <span class="icon-bar middle-angle"></span>
+                                <span class="icon-bar last-angle"></span>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6 col-6">
+                        <div class="navbar-header">
+                            <a class="navbar-brand" href="/index.html">
+                                <img src="/assets/images/logo.svg" alt="MERKAL — Mercado Gastronómico">
+                            </a>
+                        </div>
+                    </div>
+                    <div class="col-lg-6 col-md-1 col-1">
+                        <div id="navbar" class="collapse navbar-collapse navigation-holder">
+                            <button class="menu-close"><i class="ti-close"></i></button>
+                            <ul class="nav navbar-nav mb-2 mb-lg-0">
+                                <li><a class="{{ 'active' if pageId == 'inicio' }}" href="/index.html">Inicio</a></li>
+                                <li><a class="{{ 'active' if pageId == 'nosotros' }}" href="/nosotros.html">Nosotros</a></li>
+                                <li><a class="{{ 'active' if pageId == 'locales' }}" href="/locales.html">Locales</a></li>
+                                <li><a class="{{ 'active' if pageId == 'inicio' }}" href="/index.html#comunidad">Comunidad</a></li>
+                                <li><a class="{{ 'active' if pageId == 'aplicar' }}" href="/aplicar.html#contacto">Contacto</a></li>
+                            </ul>
+                        </div>
+                        <!-- end of nav-collapse -->
+                    </div>
+                    <div class="col-lg-3 col-md-3 col-2">
+                        <div class="header-right">
+                            <a href="/aplicar.html#formulario" class="btn-solid header-cta">Quiero un local</a>
+                            <!-- NEW ICON -->
+                            <button type="button" class="daider-menu-trigger" id="daiderMenuTrigger">
+                                <span></span>
+                                <span></span>
+                            </button>
+                            <div class="shape-top">
+                                <img src="/assets/images/shape-3.svg" alt="">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div><!-- end of container -->
+        </nav>
+    </div>
+</header>
+<div class="daider-overlay-menu" id="daiderOverlayMenu">
+    <div class="daider-overlay-bg" id="daiderOverlayBg"></div>
+    <div class="daider-overlay-panel">
+        <button type="button" class="daider-overlay-close" id="daiderOverlayClose">
+            <span></span>
+            <span></span>
+        </button>
+        <nav class="daider-overlay-nav">
+            <ul>
+                <li class="{{ 'active' if pageId == 'inicio' }}"><a href="/index.html">Inicio</a></li>
+                <li class="{{ 'active' if pageId == 'nosotros' }}"><a href="/nosotros.html">Nosotros</a></li>
+                <li class="{{ 'active' if pageId == 'locales' }}"><a href="/locales.html">Locales</a></li>
+                <li><a href="/index.html#comunidad">Comunidad</a></li>
+                <li class="{{ 'active' if pageId == 'aplicar' }}"><a href="/aplicar.html#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </div>
+</div>
+<!-- end of header -->

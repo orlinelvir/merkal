@@ -1,14 +1,14 @@
 {
-  "_comentario": "Datos de 'Configuración del sitio'. En Fase 1 esto lo alimenta el panel (Decap CMS); por ahora es este JSON. Todo lo vacío se oculta en las plantillas — no inventar valores aquí.",
   "direccion": "",
   "mapa_embed_url": "",
   "telefono": "",
   "whatsapp_atencion": "",
   "correo": "",
-  "horario": "",
+  "horario_resumen": "",
+  "horario_por_dia": [],
   "instagram": "",
   "facebook": "",
   "tiktok": "",
-  "sitio_web": "",
+  "servicios": [],
   "umbral_directorio": 6
 }

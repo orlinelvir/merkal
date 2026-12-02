@@ -1,0 +1,113 @@
+backend:
+  name: git-gateway
+  branch: main
+
+local_backend: true
+
+media_folder: "src/assets/images/uploads"
+public_folder: "/assets/images/uploads"
+
+collections:
+  - name: "locales"
+    label: "Locales"
+    label_singular: "Local"
+    folder: "src/content/locales"
+    create: true
+    slug: "{{slug}}"
+    media_folder: "/assets/images/locales"
+    public_folder: "/assets/images/locales"
+    extension: json
+    format: json
+    fields:
+      - { label: "Nombre del local", name: "nombre", widget: "string", required: true }
+      - label: "Categoría"
+        name: "categoria"
+        widget: "select"
+        required: true
+        options:
+          - { label: "Comida rápida", value: "comida-rapida" }
+          - { label: "Comida típica hondureña", value: "tipica" }
+          - { label: "Cocina internacional", value: "internacional" }
+          - { label: "Parrilla y asados", value: "parrilla" }
+          - { label: "Mariscos", value: "mariscos" }
+          - { label: "Pizza", value: "pizza" }
+          - { label: "Postres y dulces", value: "postres" }
+          - { label: "Cafetería y repostería", value: "cafeteria" }
+          - { label: "Panadería", value: "panaderia" }
+          - { label: "Bebidas, bar y coctelería", value: "bebidas" }
+          - { label: "Vegano, vegetariano y saludable", value: "saludable" }
+          - { label: "Otros", value: "otros" }
+      - { label: "Descripción corta", name: "descripcion_corta", widget: "string", pattern: ['^.{1,160}$', "Máximo 160 caracteres"], required: true }
+      - { label: "Logo (PNG/SVG, fondo transparente, mín. 500×500)", name: "logo", widget: "image", required: true }
+      - { label: "Foto destacada (JPG, cuadrada o 4:3, mín. 800×800)", name: "foto_destacada", widget: "image", required: true }
+      - { label: "Horario (si difiere del horario general del mercado)", name: "horario", widget: "string", required: false }
+      - { label: "WhatsApp (+504 XXXX-XXXX)", name: "whatsapp", widget: "string", required: false }
+      - { label: "Instagram", name: "instagram", widget: "string", required: false }
+      - { label: "Facebook o sitio web", name: "facebook_sitio_web", widget: "string", required: false }
+      - { label: "Menú (PDF, máx. 5MB)", name: "menu", widget: "file", required: false }
+      - label: "Estado"
+        name: "estado"
+        widget: "select"
+        required: true
+        default: "activo"
+        options:
+          - { label: "Activo (se publica)", value: "activo" }
+          - { label: "Inactivo (no se publica)", value: "inactivo" }
+      - { label: "Orden de aparición (opcional)", name: "orden", widget: "number", required: false, value_type: "int" }
+      - { label: "Notas internas (nunca se publican)", name: "notas_internas", widget: "text", required: false }
+
+  - name: "eventos"
+    label: "Eventos"
+    label_singular: "Evento"
+    folder: "src/content/eventos"
+    create: true
+    slug: "{{year}}-{{month}}-{{day}}-{{slug}}"
+    media_folder: "/assets/images/eventos"
+    public_folder: "/assets/images/eventos"
+    extension: json
+    format: json
+    fields:
+      - { label: "Título", name: "titulo", widget: "string", required: true }
+      - { label: "Fecha y hora", name: "fecha", widget: "datetime", required: true }
+      - { label: "Imagen (JPG, 1200×800)", name: "imagen", widget: "image", required: true }
+      - { label: "Descripción", name: "descripcion", widget: "text", pattern: ['^.{1,300}$', "Máximo 300 caracteres"], required: true }
+      - label: "Tipo"
+        name: "tipo"
+        widget: "select"
+        required: true
+        options: ["Arte", "Música", "Taller", "Feria", "Otro"]
+      - { label: "Evento del mes (solo uno a la vez)", name: "evento_del_mes", widget: "boolean", default: false, required: false }
+      - { label: "Publicado", name: "publicado", widget: "boolean", default: true, required: true }
+
+  - name: "configuracion"
+    label: "Configuración del sitio"
+    files:
+      - name: "general"
+        label: "Datos generales"
+        file: "src/_data/site.json"
+        fields:
+          - { label: "Dirección", name: "direccion", widget: "string", required: false }
+          - { label: "Enlace de Google Maps (embed)", name: "mapa_embed_url", widget: "string", required: false }
+          - { label: "Teléfono", name: "telefono", widget: "string", required: false }
+          - { label: "WhatsApp de atención (+504XXXXXXXX)", name: "whatsapp_atencion", widget: "string", required: false }
+          - { label: "Correo", name: "correo", widget: "string", required: false }
+          - { label: "Horario (resumen, para el footer)", name: "horario_resumen", widget: "string", required: false }
+          - label: "Horario por día"
+            name: "horario_por_dia"
+            widget: "list"
+            required: false
+            fields:
+              - { label: "Día", name: "dia", widget: "string" }
+              - { label: "Horario", name: "horario", widget: "string" }
+          - { label: "Instagram", name: "instagram", widget: "string", required: false }
+          - { label: "Facebook", name: "facebook", widget: "string", required: false }
+          - { label: "TikTok", name: "tiktok", widget: "string", required: false }
+          - label: "Servicios del mercado"
+            name: "servicios"
+            widget: "list"
+            required: false
+            fields:
+              - { label: "Ícono (clase Themify, ej. ti-car)", name: "icono", widget: "string" }
+              - { label: "Nombre", name: "nombre", widget: "string" }
+              - { label: "Descripción", name: "descripcion", widget: "string" }
+          - { label: "Umbral del directorio (locales activos para mostrar la grilla completa)", name: "umbral_directorio", widget: "number", value_type: "int", default: 6 }

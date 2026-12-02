@@ -279,68 +279,56 @@
     }
 
     /*------------------------------------------
-        = CONTACT FORM SUBMISSION
+        = FORMULARIO "QUIERO UN LOCAL" (aplicar.html)
+        Envía a Google Apps Script (ver scripts/apps-script-formulario.gs).
+        Pegar aquí la URL /exec una vez desplegado el script.
     -------------------------------------------*/
+    var FORM_ENDPOINT = "PEGAR_AQUI_LA_URL_DEL_APPS_SCRIPT_DESPLEGADO";
+
     if ($("#contact-form-main").length) {
-        $("#contact-form-main").validate({
-            rules: {
-                name: {
-                    required: true,
-                    minlength: 2
-                },
+        $("#contact-form-main").on("submit", function (e) {
+            e.preventDefault();
+            var form = this;
 
-                email: "required",
-
-                phone: "required",
-
-                adress: "required",
-
-                guest: "required",
-
-                meal: "required",
-
-                date: "required",
-
-                what: "required",
-
-                service: "required",
-            },
-
-            messages: {
-                name: "Please enter your name",
-                email: "Please enter your email address",
-                phone: "Please enter your phone number",
-                adress: "Please enter your adress",
-                guest: "Please select your guest Number",
-                meal: "Please select your Meal Name",
-                date: "Please select your Date",
-                what: "Please select your Reason",
-                service: "Please select your Service"
-            },
-
-            submitHandler: function (form) {
-                $.ajax({
-                    type: "POST",
-                    url: "mail-contact.php",
-                    data: $(form).serialize(),
-                    success: function () {
-                        $("#loader").hide();
-                        $("#success").slideDown("slow");
-                        setTimeout(function () {
-                            $("#success").slideUp("slow");
-                        }, 3000);
-                        form.reset();
-                    },
-                    error: function () {
-                        $("#loader").hide();
-                        $("#error").slideDown("slow");
-                        setTimeout(function () {
-                            $("#error").slideUp("slow");
-                        }, 3000);
-                    }
-                });
-                return false; // required to block normal submit since you used ajax
+            // Honeypot anti-spam: si este campo oculto llega lleno, se descarta en silencio.
+            if ($(form).find("[name='sitio_web']").val()) {
+                return false;
             }
+
+            if (!form.checkValidity()) {
+                form.reportValidity();
+                return false;
+            }
+
+            $("#loader").show();
+            $("#success, #error").slideUp(0);
+
+            fetch(FORM_ENDPOINT, {
+                method: "POST",
+                body: new FormData(form)
+            })
+                .then(function (res) { return res.json(); })
+                .then(function (data) {
+                    $("#loader").hide();
+                    if (data && data.ok) {
+                        $("#success").slideDown("slow");
+                        form.reset();
+                    } else {
+                        $("#error").slideDown("slow");
+                    }
+                    setTimeout(function () {
+                        $("#success, #error").slideUp("slow");
+                    }, 4000);
+                })
+                .catch(function () {
+                    $("#loader").hide();
+                    $("#error").slideDown("slow");
+                    setTimeout(function () {
+                        $("#error").slideUp("slow");
+                    }, 4000);
+                });
+
+            return false;
         });
     }
 

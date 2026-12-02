@@ -565,3 +565,14 @@ description: "Un mercado gastronómico con más de 60 propuestas bajo un mismo t
             </div>
         </section>
         <!-- end beyond sale section -->
+
+        <!-- TEMPORAL (Fase 1): prueba de que /admin alimenta esta página solo.
+             La sección "Comunidad" real con diseño es trabajo de Fase 2. -->
+        <section class="container" id="comunidad" style="padding:40px 0;">
+            <h3>Eventos cargados desde el panel ({{ eventos.length }})</h3>
+            <ul>
+                {% for evento in eventos %}
+                <li>{{ evento.titulo }} — {{ evento.fecha }} — {{ "Evento del mes" if evento.evento_del_mes }}</li>
+                {% endfor %}
+            </ul>
+        </section>

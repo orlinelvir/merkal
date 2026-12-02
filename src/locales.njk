@@ -160,3 +160,14 @@ description: "Explora los locales gastronómicos de MERKAL por categoría."
         </div>
         <!-- end product section -->
 
+
+        <!-- TEMPORAL (Fase 1): prueba de que /admin alimenta esta página solo.
+             La grilla real de tarjetas con filtros es trabajo de Fase 2. -->
+        <section class="container" style="padding:40px 0;">
+            <h3>Locales cargados desde el panel ({{ locales.length }})</h3>
+            <ul>
+                {% for local in locales %}
+                <li>{{ local.nombre }} — {{ local.categoria }} — {{ local.estado }}</li>
+                {% endfor %}
+            </ul>
+        </section>

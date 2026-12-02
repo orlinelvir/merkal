@@ -40,8 +40,8 @@
                                 {% if site.direccion %}<li>{{ site.direccion }}</li>{% endif %}
                                 {% if site.telefono %}<li>{{ site.telefono }}</li>{% endif %}
                                 {% if site.correo %}<li>{{ site.correo }}</li>{% endif %}
-                                {% if site.horario %}<li>{{ site.horario }}</li>{% endif %}
-                                {% if not (site.direccion or site.telefono or site.correo or site.horario) %}
+                                {% if site.horario_resumen %}<li>{{ site.horario_resumen }}</li>{% endif %}
+                                {% if not (site.direccion or site.telefono or site.correo or site.horario_resumen) %}
                                 <li class="pendiente-aviso">PENDIENTE: datos de contacto del cliente</li>
                                 {% endif %}
                             </ul>

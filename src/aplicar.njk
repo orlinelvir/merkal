@@ -11,112 +11,117 @@ description: "¿Tienes un concepto gastronómico? Aplica para tener tu local en 
                 <div class="row justify-content-center">
                     <div class="col col-lg-12 col-md-12 col-12">
                         <div class="wpo-breadcumb-wrap wow fadeInUp" data-wow-delay="0.2s">
-                            <h1>Contact</h1>
-                            <p>Aero, climbing, time trial, and endurance frames every one wind-tunnel tested and
-                                race-team approved before it reaches
-                                the floor.</p>
+                            <h1>Quiero un local en Merkal</h1>
+                            <p>Cuéntanos de tu concepto y te contactamos.</p>
                         </div>
                     </div>
                 </div>
             </div>
         </section>
         <!-- end page-title -->
-        <!-- start contact page section -->
-        <section class="wpo-contact-pg-section section-padding">
+
+        <!-- start formulario -->
+        <section class="wpo-contact-pg-section section-padding" id="formulario">
             <div class="container">
                 <div class="wpo-contact-wrap">
-                    <div class="office-info-wrap">
-                        <div class="row">
-                            <div class="contact-top-card">
-                                <div class="contact-top-left wow fadeInUp" data-wow-delay="0.2s">
-                                    <h2>Let’s connect</h2>
-                                    <p>We’re here to help with anything orders, product questions, or general support.
-                                    </p>
-                                </div>
-                                <div class="contact-top-right">
-                                    <div class="office-info-item wow fadeInUp" data-wow-delay="0.3s">
-                                        <div class="office-info-icon">
-                                            <img src="assets/images/contact/icon-1.svg" alt="">
-                                        </div>
-                                        <div class="office-info-text">
-                                            <small>Call Us</small>
-                                            <span>+880 1234 567 890</span>
-                                        </div>
-                                    </div>
-                                    <div class="office-info-item wow fadeInUp" data-wow-delay="0.4s">
-                                        <div class="office-info-icon">
-                                            <img src="assets/images/contact/icon-2.svg" alt="">
-                                        </div>
-                                        <div class="office-info-text">
-                                            <small>Email Support</small>
-                                            <span>support@bycol.com</span>
-                                        </div>
-                                    </div>
-                                    <div class="office-info-item wow fadeInUp" data-wow-delay="0.5s">
-                                        <div class="office-info-icon">
-                                            <img src="assets/images/contact/icon-3.svg" alt="">
-                                        </div>
-                                        <div class="office-info-text">
-                                            <small>Office Location</small>
-                                            <span>123 Main St, City, Country</span>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
                     <div class="row">
                         <div class="col-lg-12 col-md-12 col-12">
                             <div class="contact-form-area wow fadeInUp" data-wow-delay="0.6s">
-                                <div class="wpo-section-title-s2">
-                                    <h2>Contact form</h2>
-                                </div>
                                 <form method="post" class="contact-validation-active" id="contact-form-main">
                                     <div class="row">
                                         <div class="col col-lg-6 col-md-6 col-12">
                                             <div class="input-item">
-                                                <label for="name">Full name *</label>
-                                                <input type="text" class="form-control" name="name" id="name"
-                                                    placeholder="Enter your full name">
+                                                <label for="nombre">Nombre completo</label>
+                                                <input type="text" class="form-control" name="nombre" id="nombre"
+                                                    required>
                                             </div>
                                         </div>
                                         <div class="col col-lg-6 col-md-6 col-12">
                                             <div class="input-item">
-                                                <label for="email">Email</label>
-                                                <input type="email" class="form-control" name="email" id="email"
-                                                    placeholder="Enter your email">
+                                                <label for="negocio">Nombre del negocio o concepto</label>
+                                                <input type="text" class="form-control" name="negocio" id="negocio"
+                                                    required>
+                                            </div>
+                                        </div>
+                                        <div class="col col-lg-6 col-md-6 col-12">
+                                            <div class="input-item">
+                                                <label for="categoria">Tipo de cocina</label>
+                                                <select class="form-control" name="categoria" id="categoria" required>
+                                                    <option value="" disabled selected>Selecciona una categoría</option>
+                                                    <option value="comida-rapida">Comida rápida</option>
+                                                    <option value="tipica">Comida típica hondureña</option>
+                                                    <option value="internacional">Cocina internacional</option>
+                                                    <option value="parrilla">Parrilla y asados</option>
+                                                    <option value="mariscos">Mariscos</option>
+                                                    <option value="pizza">Pizza</option>
+                                                    <option value="postres">Postres y dulces</option>
+                                                    <option value="cafeteria">Cafetería y repostería</option>
+                                                    <option value="panaderia">Panadería</option>
+                                                    <option value="bebidas">Bebidas, bar y coctelería</option>
+                                                    <option value="saludable">Vegano, vegetariano y saludable</option>
+                                                    <option value="otros">Otros</option>
+                                                </select>
+                                            </div>
+                                        </div>
+                                        <div class="col col-lg-6 col-md-6 col-12">
+                                            <div class="input-item">
+                                                <label for="telefono">Teléfono o WhatsApp</label>
+                                                <input type="text" inputmode="tel" class="form-control" name="telefono"
+                                                    id="telefono" placeholder="+504 XXXX-XXXX" required>
+                                            </div>
+                                        </div>
+                                        <div class="col col-lg-6 col-md-6 col-12">
+                                            <div class="input-item">
+                                                <label for="correo">Correo electrónico</label>
+                                                <input type="email" class="form-control" name="correo" id="correo"
+                                                    required>
+                                            </div>
+                                        </div>
+                                        <div class="col col-lg-6 col-md-6 col-12">
+                                            <div class="input-item">
+                                                <label for="redes">Instagram o Facebook del negocio</label>
+                                                <input type="text" class="form-control" name="redes" id="redes">
                                             </div>
                                         </div>
                                         <div class="col col-lg-12 col-md-12 col-12">
                                             <div class="input-item">
-                                                <label for="phone">Phone</label>
-                                                <input type="number" class="form-control" name="phone" id="phone"
-                                                    placeholder="Enter your phone number">
+                                                <label for="mensaje">Cuéntanos de tu propuesta</label>
+                                                <textarea class="form-control" name="mensaje" id="mensaje"
+                                                    required></textarea>
                                             </div>
                                         </div>
                                         <div class="col col-lg-12 col-md-12 col-12">
-                                            <div class="input-item">
-                                                <label for="email">Description</label>
-                                                <textarea class="form-control" name="note" id="note"
-                                                    placeholder="Write short description"></textarea>
+                                            <div class="input-item consentimiento-item">
+                                                <label for="consentimiento">
+                                                    <input type="checkbox" name="consentimiento" id="consentimiento"
+                                                        required>
+                                                    Acepto que, si mi negocio forma parte de MERKAL, se publiquen su
+                                                    nombre, logo, fotos y datos de contacto en el sitio web. Leí el
+                                                    <a href="/privacidad.html">Aviso de privacidad</a>.
+                                                </label>
                                             </div>
+                                        </div>
+                                        <!-- honeypot anti-spam: debe quedar vacío y oculto -->
+                                        <div class="input-item" style="position:absolute;left:-9999px;" aria-hidden="true">
+                                            <label for="sitio_web">No llenar este campo</label>
+                                            <input type="text" name="sitio_web" id="sitio_web" tabindex="-1" autocomplete="off">
                                         </div>
                                         <div class="col col-lg-12 col-md-12 col-12">
                                             <div class="submit-area">
-                                                <button type="submit" class="theme-btn">
-                                                    Get a free quote now
+                                                <button type="submit" class="btn-solid">
+                                                    Enviar solicitud
                                                 </button>
-                                                <div id="loader">
+                                                <div id="loader" style="display:none;">
                                                     <i class="ti-reload"></i>
                                                 </div>
                                             </div>
                                         </div>
                                     </div>
                                     <div class="clearfix error-handling-messages">
-                                        <div id="success">Thank you</div>
-                                        <div id="error"> Error occurred while sending email. Please try again
-                                            later.
-                                        </div>
+                                        <div id="success" style="display:none;">¡Gracias! Recibimos tu solicitud y te
+                                            contactaremos pronto.</div>
+                                        <div id="error" style="display:none;">No pudimos enviar tu solicitud.
+                                            Inténtalo de nuevo o escríbenos por WhatsApp.</div>
                                     </div>
                                 </form>
                             </div>
@@ -125,5 +130,59 @@ description: "¿Tienes un concepto gastronómico? Aplica para tener tu local en 
                 </div>
             </div>
         </section>
-        <!-- end contact page section -->
+        <!-- end formulario -->
 
+        <!-- start contacto -->
+        <section class="wpo-contact-pg-section section-padding" id="contacto">
+            <div class="container">
+                <div class="wpo-contact-wrap">
+                    <div class="office-info-wrap">
+                        <div class="row">
+                            <div class="contact-top-card">
+                                <div class="contact-top-right">
+                                    {% if site.whatsapp_atencion %}
+                                    <div class="office-info-item wow fadeInUp" data-wow-delay="0.3s">
+                                        <div class="office-info-text">
+                                            <small>WhatsApp de atención</small>
+                                            <span><a
+                                                    href="https://wa.me/{{ site.whatsapp_atencion }}">{{ site.whatsapp_atencion }}</a></span>
+                                        </div>
+                                    </div>
+                                    {% endif %}
+                                    {% if site.correo %}
+                                    <div class="office-info-item wow fadeInUp" data-wow-delay="0.4s">
+                                        <div class="office-info-text">
+                                            <small>Correo</small>
+                                            <span>{{ site.correo }}</span>
+                                        </div>
+                                    </div>
+                                    {% endif %}
+                                    {% if site.direccion %}
+                                    <div class="office-info-item wow fadeInUp" data-wow-delay="0.5s">
+                                        <div class="office-info-text">
+                                            <small>Dirección y horario</small>
+                                            <span>{{ site.direccion }}{% if site.horario_resumen %} — {{ site.horario_resumen }}{% endif %}</span>
+                                        </div>
+                                    </div>
+                                    {% endif %}
+                                    {% if not (site.whatsapp_atencion or site.correo or site.direccion) %}
+                                    <p class="pendiente-aviso">PENDIENTE: datos de contacto del cliente (ver
+                                        Configuración del sitio en /admin).</p>
+                                    {% endif %}
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    {% if site.mapa_embed_url %}
+                    <div class="row">
+                        <div class="col-lg-12">
+                            <iframe src="{{ site.mapa_embed_url }}" width="100%" height="400" style="border:0;"
+                                allowfullscreen="" loading="lazy"></iframe>
+                        </div>
+                    </div>
+                    {% endif %}
+                    <p>¿Tienes otra consulta? Escríbenos por WhatsApp.</p>
+                </div>
+            </div>
+        </section>
+        <!-- end contacto -->

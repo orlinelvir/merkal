@@ -4,3 +4,5 @@ _site/
 .vercel/
 .DS_Store
 *.log
+.vercel
+.env*

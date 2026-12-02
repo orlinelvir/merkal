@@ -1,7 +1,7 @@
 @charset "UTF-8";
 /*------------------------------------------------------------------
 [Master Stylesheet]
-Theme Name:   Bycol - Bike Shop HTML Template
+Theme Name:   Merkal - Mercado Gastronómico
 Version:        1.0.0
 -------------------------------------------------------------------*/
 /*--------------------------------------------------------------
@@ -28,7 +28,7 @@ Version:        1.0.0
 
 5.0 About Page
 
-6.0 Bike Page
+6.0 Directorio de locales
 
 7.0 Blog Page
 
@@ -607,20 +607,20 @@ img {
 }
 
 /*------------------------------------
-	Bike sidebar
+	Directorio Sidebar
 ------------------------------------*/
 @media (max-width: 991px) {
-  .wpo-bike-sidebar {
+  .wpo-directorio-sidebar {
     margin-top: 50px;
   }
 }
-.wpo-bike-sidebar .filter-item {
+.wpo-directorio-sidebar .filter-item {
   margin-bottom: 52px;
 }
-.wpo-bike-sidebar .filter-item:last-child {
+.wpo-directorio-sidebar .filter-item:last-child {
   margin-bottom: 0;
 }
-.wpo-bike-sidebar .filter-item h4 {
+.wpo-directorio-sidebar .filter-item h4 {
   margin: 0;
   color: #68611a;
   font-weight: 600;
@@ -629,7 +629,7 @@ img {
   letter-spacing: 0.32px;
   margin-bottom: 20px;
 }
-.wpo-bike-sidebar .filter-option {
+.wpo-directorio-sidebar .filter-option {
   display: flex;
   align-items: center;
   gap: 9px;
@@ -641,28 +641,28 @@ img {
   font-size: 16px;
   line-height: 145%;
 }
-.wpo-bike-sidebar .filter-option:last-child {
+.wpo-directorio-sidebar .filter-option:last-child {
   margin-bottom: 0;
 }
-.wpo-bike-sidebar .filter-option input {
+.wpo-directorio-sidebar .filter-option input {
   position: absolute;
   width: 0;
   height: 0;
   opacity: 0;
   visibility: hidden;
 }
-.wpo-bike-sidebar .filter-option input:checked + .check-box {
+.wpo-directorio-sidebar .filter-option input:checked + .check-box {
   background: #68611a;
   border-color: #68611a;
 }
-.wpo-bike-sidebar .filter-option input:checked + .check-box::after {
+.wpo-directorio-sidebar .filter-option input:checked + .check-box::after {
   opacity: 1;
   transform: rotate(45deg) scale(1);
 }
-.wpo-bike-sidebar .filter-option input:checked ~ .filter-name {
+.wpo-directorio-sidebar .filter-option input:checked ~ .filter-name {
   color: #68611a;
 }
-.wpo-bike-sidebar .filter-option .check-box {
+.wpo-directorio-sidebar .filter-option .check-box {
   width: 16px;
   height: 16px;
   flex: 0 0 17px;
@@ -673,7 +673,7 @@ img {
   background: transparent;
   transition: all 0.2s ease;
 }
-.wpo-bike-sidebar .filter-option .check-box::after {
+.wpo-directorio-sidebar .filter-option .check-box::after {
   content: "";
   position: absolute;
   width: 5px;
@@ -686,19 +686,19 @@ img {
   transform: rotate(45deg) scale(0);
   transition: all 0.15s ease;
 }
-.wpo-bike-sidebar .filter-option .filter-name {
+.wpo-directorio-sidebar .filter-option .filter-name {
   white-space: nowrap;
   transition: color 0.2s ease;
 }
-.wpo-bike-sidebar .filter-option .filter-count {
+.wpo-directorio-sidebar .filter-option .filter-count {
   color: #656565;
   font-size: 14px;
   margin-left: 1px;
 }
-.wpo-bike-sidebar .filter-option:hover .filter-name {
+.wpo-directorio-sidebar .filter-option:hover .filter-name {
   color: #d7d7d7;
 }
-.wpo-bike-sidebar .filter-option:hover .check-box {
+.wpo-directorio-sidebar .filter-option:hover .check-box {
   border-color: #777;
 }
 
@@ -2600,12 +2600,12 @@ img {
   color: #3d3910;
   display: block;
 }
-.wpo-hero-static .hero-all-item .hero-bottom .hero-bottom-right .hero-content .bike-image {
+.wpo-hero-static .hero-all-item .hero-bottom .hero-bottom-right .hero-content .hero-image-frame {
   border: 1px solid #e3d3b4;
   border-radius: 8px;
   margin-left: 10px;
 }
-.wpo-hero-static .hero-all-item .hero-bottom .hero-bottom-right .hero-content .bike-image img {
+.wpo-hero-static .hero-all-item .hero-bottom .hero-bottom-right .hero-content .hero-image-frame img {
   border-radius: 8px;
   width: 100%;
   height: 100%;
@@ -4265,24 +4265,24 @@ img {
 }
 
 /*--------------------------------------------------------------
-6.0 Bike Page
+6.0 Directorio de locales
 --------------------------------------------------------------*/
-.wpo-bike-page .hidden {
+.wpo-directorio-page .hidden {
   display: none;
 }
-.wpo-bike-page .container-fluid {
+.wpo-directorio-page .container-fluid {
   max-width: 1420px;
 }
 @media (max-width: 991px) {
-  .wpo-bike-page .container-fluid {
+  .wpo-directorio-page .container-fluid {
     max-width: 720px;
     margin: 0 auto;
   }
 }
-.wpo-bike-page .sorting-section {
+.wpo-directorio-page .sorting-section {
   padding-bottom: 20px;
 }
-.wpo-bike-page .sorting-section ul {
+.wpo-directorio-page .sorting-section ul {
   display: flex;
   justify-content: space-between;
   list-style: none;
@@ -4290,12 +4290,12 @@ img {
   flex-wrap: wrap;
 }
 @media (max-width: 425px) {
-  .wpo-bike-page .sorting-section ul {
+  .wpo-directorio-page .sorting-section ul {
     flex-direction: column;
     align-items: start;
   }
 }
-.wpo-bike-page .sorting-section ul li {
+.wpo-directorio-page .sorting-section ul li {
   color: #3d3910;
   font-weight: 500;
   font-size: 16px;
@@ -4305,14 +4305,14 @@ img {
   gap: 5px;
 }
 @media (max-width: 425px) {
-  .wpo-bike-page .sorting-section ul li {
+  .wpo-directorio-page .sorting-section ul li {
     margin-bottom: 10px;
   }
 }
-.wpo-bike-page .sorting-section ul li small {
+.wpo-directorio-page .sorting-section ul li small {
   color: #68611a;
 }
-.wpo-bike-page .sorting-section ul li strong {
+.wpo-directorio-page .sorting-section ul li strong {
   display: block;
   padding-right: 10px;
   color: #3d3910;
@@ -4320,43 +4320,43 @@ img {
   font-size: 16px;
   line-height: 145%;
 }
-.wpo-bike-page .sorting-section ul li .select {
+.wpo-directorio-page .sorting-section ul li .select {
   color: #68611a;
 }
-.wpo-bike-page .sorting-section .nice-select {
+.wpo-directorio-page .sorting-section .nice-select {
   background-color: #ffffff;
   border: 1px solid #e3d3b4;
   color: #68611a;
   padding-right: 40px;
   padding-left: 30px;
 }
-.wpo-bike-page .sorting-section .nice-select.option {
+.wpo-directorio-page .sorting-section .nice-select.option {
   height: 30px;
 }
-.wpo-bike-page .sorting-section .nice-select ul {
+.wpo-directorio-page .sorting-section .nice-select ul {
   display: block;
 }
-.wpo-bike-page .sorting-section .nice-select::after {
+.wpo-directorio-page .sorting-section .nice-select::after {
   width: 7px;
   height: 7px;
   border-bottom: 2px solid #68611a;
   border-right: 2px solid #68611a;
 }
-.wpo-bike-page .sorting-section .nice-select .list {
+.wpo-directorio-page .sorting-section .nice-select .list {
   background: rgba(26, 26, 26, 0.75);
   box-shadow: 8px 8px 24px 0px rgba(0, 0, 0, 0.25);
   backdrop-filter: blur(20px);
 }
-.wpo-bike-page .sorting-section .nice-select .list li {
+.wpo-directorio-page .sorting-section .nice-select .list li {
   color: #3d3910;
 }
-.wpo-bike-page .sorting-section .nice-select .option:hover {
+.wpo-directorio-page .sorting-section .nice-select .option:hover {
   color: red;
   color: #68611a;
   background-color: #fff3df;
 }
-.wpo-bike-page .nice-select .option.focus,
-.wpo-bike-page .nice-select .option.selected.focus {
+.wpo-directorio-page .nice-select .option.focus,
+.wpo-directorio-page .nice-select .option.selected.focus {
   color: #68611a;
   background-color: transparent;
 }

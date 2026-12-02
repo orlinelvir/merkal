@@ -1,6 +1,6 @@
 /*------------------------------------------------------------------
 [Master Stylesheet]
-Theme Name:   Bycol - Bike Shop HTML Template
+Theme Name:   Merkal - Mercado Gastronómico
 Version:        1.0.0
 -------------------------------------------------------------------*/
 
@@ -28,7 +28,7 @@ Version:        1.0.0
 
 5.0 About Page
 
-6.0 Bike Page
+6.0 Directorio de locales
 
 7.0 Blog Page
 
@@ -62,7 +62,7 @@ Version:        1.0.0
 
 // components
 @import "components/section-title";
-@import "components/bike-sidebar";
+@import "components/directorio-sidebar";
 @import "components/buttons";
 @import "components/form";
 @import "components/social-links";
@@ -83,6 +83,6 @@ Version:        1.0.0
 @import "page/home-default";
 @import "page/_about";
 @import "page/_contact";
-@import "page/_bike";
+@import "page/_directorio";
 @import "page/_locales";
 @import "page/_error-404";

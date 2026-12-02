@@ -4,7 +4,8 @@
 
 /* wpo-site-footer */
 .wpo-site-footer {
-    background-color: $section-bg-color-s2; // banda oscura oliva
+    // bg-shape.png era un placeholder gris de stock; se usa el color de tarjeta de la plantilla
+    background-color: $card-bg-color;
     margin: 0 10px;
     border-radius: 24px;
     padding-bottom: 50px;
@@ -19,32 +20,24 @@
 
     p {
         margin: 0;
-        color: $text-color-s2;
+        color: $text-color;
         font-weight: 400;
         font-size: 16px;
         line-height: 155%;
     }
 
     li {
-        color: $text-color-s2;
+        color: $white;
     }
 
     .footer-logo {
         text-align: center;
         position: relative;
         z-index: 1;
+        padding-top: 50px;
 
-
-        // El logo completo es versión positiva (oliva/rojo): va sobre una placa crema
-        a {
-            display: inline-block;
-            background: $body-bg-color;
-            border-radius: 16px;
-            padding: 14px 28px;
-        }
 
         img {
-            display: block;
             max-width: 100%;
             height: auto;
         }
@@ -64,14 +57,14 @@
     }
 
     .wpo-footer-wrapper {
-        padding-top: 150px;
+        padding-top: 50px;
 
         @media (max-width: 991px) {
-            padding-top: 120px;
+            padding-top: 40px;
         }
 
         @media (max-width: 767px) {
-            padding-top: 90px;
+            padding-top: 30px;
         }
     }
 
@@ -125,7 +118,7 @@
                 width: 100%;
                 background: #282828;
                 border: 1px solid #ffffff1a;
-                color: $text-color-s2;
+                color: $text-color;
                 font-weight: 400;
                 font-size: 15px;
                 line-height: 136%;
@@ -137,19 +130,19 @@
                 }
 
                 &::-webkit-input-placeholder {
-                    color: $text-color-s2;
+                    color: $text-color;
                 }
 
                 &::-moz-placeholder {
-                    color: $text-color-s2;
+                    color: $text-color;
                 }
 
                 &:-ms-input-placeholder {
-                    color: $text-color-s2;
+                    color: $text-color;
                 }
 
                 &:-moz-placeholder {
-                    color: $text-color-s2;
+                    color: $text-color;
                 }
             }
 
@@ -158,7 +151,7 @@
                 right: 0;
                 top: 0;
                 text-align: center;
-                color: $text-color-s2;
+                color: $white;
                 display: block;
                 border: 1px solid transparent;
                 border-radius: 22px;
@@ -184,7 +177,7 @@
 
         h3 {
             margin: 0;
-            color: $text-color-s2;
+            color: $white;
             font-weight: 600;
             font-size: 20px;
             line-height: 91%;
@@ -197,8 +190,8 @@
 
     .footer-middle-item {
         padding: 60px 0;
-        border-top: 1px solid rgba(255, 243, 223, 0.3);
-        border-bottom: 1px solid rgba(255, 243, 223, 0.3);
+        border-top: 1px solid $border-color;
+        border-bottom: 1px solid $border-color;
 
         @media (max-width: 991px) {
             flex-wrap: wrap;
@@ -235,7 +228,7 @@
 
         ul {
             li {
-                color: $text-color-s2;
+                color: $white;
                 font-family: $heading-font;
                 font-weight: 600;
                 font-size: 13px;
@@ -244,12 +237,12 @@
                 text-transform: uppercase;
 
                 a {
-                    color: $text-color-s2;
+                    color: $white;
                     transition: all ease-in-out .3s;
 
                     &:hover {
                         text-decoration: underline;
-                        color: $text-color-s2;
+                        color: $theme-accent-text;
                     }
                 }
             }
@@ -277,21 +270,21 @@
         ul {
             li {
                 padding-bottom: 20px;
-                color: $text-color-s2;
+                color: $white;
                 font-weight: 600;
-                font-size: 24px;
-                line-height: 105%;
+                font-size: 20px;
+                line-height: 120%;
                 font-family: $heading-font;
 
                 @media (max-width:1199px) {
                     padding-bottom: 10px;
-                    font-size: 20px;
+                    font-size: 18px;
                 }
 
 
                 &:last-child {
                     padding-bottom: 0;
-                    color: $text-color-s2;
+                    color: $theme-accent-text;
 
                 }
             }
@@ -310,12 +303,12 @@
             li {
                 padding: 0;
                 padding-bottom: 20px;
-                color: $text-color-s2;
+                color: $text-color;
                 font-size: 18px;
                 line-height: 105%;
 
                 a {
-                    color: $text-color-s2;
+                    color: $text-color;
                 }
             }
         }
@@ -323,10 +316,11 @@
     }
 
     .footer-bottom {
-        padding-top: 80px;
+        padding-top: 30px;
+        text-align: center;
 
         @media (max-width: 767px) {
-            padding-top: 30px;
+            padding-top: 24px;
         }
 
         img {
@@ -335,11 +329,11 @@
     }
 
     .footer-bottom a {
-        color: $text-color-s2;
+        color: $text-color;
         text-decoration: underline;
 
         &:hover {
-            color: $white;
+            color: $heading-color;
         }
     }
 }

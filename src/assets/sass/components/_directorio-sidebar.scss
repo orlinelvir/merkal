@@ -95,7 +95,8 @@
 		}
 
 		.filter-count {
-			color: #656565;
+			color: $text-color;
+			opacity: 0.75;
 			font-size: 14px;
 			margin-left: 1px;
 		}

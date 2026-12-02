@@ -101,27 +101,32 @@
     /*------------------------------------------
         = HIDE PRELOADER
     -------------------------------------------*/
-    function preloader() {
-        if ($('.preloader').length) {
-            $('.preloader').delay(100).fadeOut(500, function () {
-
-                //active wow
-                wow.init();
-
-            });
-        }
-    }
-
     /*------------------------------------------
         = WOW ANIMATION SETTING
     -------------------------------------------*/
     var wow = new WOW({
-        boxClass: 'wow',      // default
-        animateClass: 'animated', // default
-        offset: 0,          // default
-        mobile: true,       // default
-        live: true        // default
+        boxClass: 'wow',
+        animateClass: 'animated',
+        offset: 0,
+        mobile: true,
+        live: true
     });
+
+    $(function () {
+        wow.init();
+    });
+
+    /*------------------------------------------
+        = HIDE PRELOADER
+    -------------------------------------------*/
+    function preloader() {
+        if ($('.preloader').length) {
+            $('.preloader').delay(100).fadeOut(400, function () {
+                if (typeof wow.sync === 'function') { wow.sync(); }
+                $(window).trigger('scroll');
+            });
+        }
+    }
 
 
     /*------------------------------------------
@@ -329,88 +334,6 @@
                 });
 
             return false;
-        });
-    }
-
-    /*------------------------------------------
-        = CONTACT FORM SUBMISSION2
-    -------------------------------------------*/
-    if ($("#contact-form").length) {
-        $("#contact-form").validate({
-            rules: {
-                name: {
-                    required: true,
-                    minlength: 2
-                },
-
-                email: "required",
-
-                phone: "required",
-
-                adress: "required",
-
-                service: {
-                    required: true
-                }
-            },
-
-            messages: {
-                name: "Please enter your name",
-                email: "Please enter your email address",
-                phone: "Please enter your phone number",
-                service: "Please select your contact service",
-                adress: "Please select your address"
-            },
-
-            submitHandler: function (form) {
-                $.ajax({
-                    type: "POST",
-                    url: "mail-contact.php",
-                    data: $(form).serialize(),
-                    success: function () {
-                        $("#loader").hide();
-                        $("#success").slideDown("slow");
-                        setTimeout(function () {
-                            $("#success").slideUp("slow");
-                        }, 3000);
-                        form.reset();
-                    },
-                    error: function () {
-                        $("#loader").hide();
-                        $("#error").slideDown("slow");
-                        setTimeout(function () {
-                            $("#error").slideUp("slow");
-                        }, 3000);
-                    }
-                });
-                return false; // required to block normal submit since you used ajax
-            }
-        });
-    }
-
-    /*------------------------------------------
-     = Header shopping cart toggle
-    -------------------------------------------*/
-    if ($(".mini-cart").length) {
-        var cartToggleBtn = $(".cart-toggle-btn");
-        var cartContent = $(".mini-cart-content");
-        var cartCloseBtn = $(".mini-cart-close");
-        var body = $("body");
-
-        cartToggleBtn.on("click", function (e) {
-            cartContent.toggleClass("mini-cart-content-toggle");
-            e.stopPropagation();
-        });
-
-        cartCloseBtn.on("click", function (e) {
-            cartContent.removeClass("mini-cart-content-toggle");
-            e.stopPropagation();
-        });
-
-        body.on("click", function () {
-            cartContent.removeClass("mini-cart-content-toggle");
-        }).find(cartContent).on("click", function (e) {
-            e.stopPropagation();
         });
     }
 

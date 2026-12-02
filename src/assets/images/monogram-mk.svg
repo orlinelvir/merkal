@@ -1,5 +1,6 @@
-<!-- PLACEHOLDER TEMPORAL: reemplazar por el signo marcario (monograma MK) real del manual de marca en cuanto se reciba el SVG del equipo. -->
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Monograma MK — Merkal">
-  <circle cx="32" cy="32" r="31" fill="none" stroke="#68611a" stroke-width="2"/>
-  <text x="32" y="41" font-family="Arial, Helvetica, sans-serif" font-weight="800" font-size="24" text-anchor="middle" fill="#68611a">MK</text>
+<!-- PLACEHOLDER TEMPORAL: reemplazar por el signo marcario (monograma MK) real del manual de marca, versión para fondo oscuro, en cuanto se reciba el SVG del equipo. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="80" height="80" role="img" aria-label="Monograma MK — Merkal">
+  <circle cx="40" cy="40" r="37" fill="#1A1A1A" stroke="#9d5117" stroke-width="2"/>
+  <circle cx="40" cy="40" r="31" fill="none" stroke="#fff3df" stroke-width="1" stroke-opacity="0.3"/>
+  <text x="40" y="49" font-family="'ClashDisplay', 'Inter Tight', Arial, sans-serif" font-weight="700" font-size="26" letter-spacing="1" text-anchor="middle" fill="#fff3df">MK</text>
 </svg>

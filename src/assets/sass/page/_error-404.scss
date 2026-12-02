@@ -7,8 +7,9 @@
 
     .error {
         img {
-            width: 100%;
-            max-width: 600px;
+            width: 140px;
+            max-width: 140px;
+            height: auto;
         }
     }
 
@@ -92,7 +93,7 @@
             color: $body-bg-color;
 
             &:hover {
-                background-color: $theme-primary-color;
+                background-color: $theme-primary-color-s2;
                 color: $heading-color;
             }
         }

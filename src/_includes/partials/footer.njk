@@ -1,5 +1,7 @@
 <!-- Footer: logo + línea de marca, 5 enlaces del menú, contacto (oculta líneas vacías),
      redes (solo las que existan), privacidad. Sin newsletter. -->
+{% set tiene_redes = site.instagram or site.facebook or site.tiktok %}
+{% set col_class = "col-lg-3 col-md-6 col-12" if tiene_redes else "col-lg-4 col-md-6 col-12" %}
 <footer class="wpo-site-footer">
     <div class="container">
         <div class="footer-logo">
@@ -10,13 +12,13 @@
         <div class="wpo-footer-wrapper">
             <div class="footer-middle-item">
                 <div class="row">
-                    <div class="col-lg-3 col-md-6 col-12">
-                        <div class="footer-text wow fadeInUp" data-wow-delay="0.3s">
+                    <div class="{{ col_class }}">
+                        <div class="footer-text">
                             <p>© {{ currentYear }} MERKAL. Todos los derechos reservados.</p>
                         </div>
                     </div>
-                    <div class="col-lg-3 col-md-6 col-12">
-                        <div class="footer-link-widget wow fadeInUp" data-wow-delay="0.4s">
+                    <div class="{{ col_class }}">
+                        <div class="footer-link-widget">
                             <div class="widget-title">
                                 <h3>Enlaces</h3>
                             </div>
@@ -31,8 +33,8 @@
                             </div>
                         </div>
                     </div>
-                    <div class="col-lg-3 col-md-6 col-12">
-                        <div class="footer-contact wow fadeInUp" data-wow-delay="0.5s">
+                    <div class="{{ col_class }}">
+                        <div class="footer-contact">
                             <div class="widget-title">
                                 <h3>Contacto</h3>
                             </div>
@@ -47,26 +49,26 @@
                             </ul>
                         </div>
                     </div>
-                    {% if site.instagram or site.facebook or site.tiktok %}
-                    <div class="col-lg-3 col-md-6 col-12">
-                        <div class="social-link-widget wow fadeInUp" data-wow-delay="0.6s">
+                    {% if tiene_redes %}
+                    <div class="{{ col_class }}">
+                        <div class="social-link-widget">
                             <div class="widget-title">
                                 <h3>Redes</h3>
                             </div>
                             <ul class="social-link">
                                 {% if site.instagram %}<li><a href="{{ site.instagram }}" target="_blank"
-                                        rel="noopener"><i class="ti-instagram"></i></a></li>{% endif %}
+                                        rel="noopener" aria-label="Instagram de MERKAL"><i class="ti-instagram"></i></a></li>{% endif %}
                                 {% if site.facebook %}<li><a href="{{ site.facebook }}" target="_blank"
-                                        rel="noopener"><i class="ti-facebook"></i></a></li>{% endif %}
+                                        rel="noopener" aria-label="Facebook de MERKAL"><i class="ti-facebook"></i></a></li>{% endif %}
                                 {% if site.tiktok %}<li><a href="{{ site.tiktok }}" target="_blank"
-                                        rel="noopener"><i class="ti-video-clapper"></i></a></li>{% endif %}
+                                        rel="noopener" aria-label="TikTok de MERKAL"><i class="ti-video-clapper"></i></a></li>{% endif %}
                             </ul>
                         </div>
                     </div>
                     {% endif %}
                 </div>
             </div>
-            <div class="footer-bottom wow fadeInUp" data-wow-delay="0.7s">
+            <div class="footer-bottom">
                 <a href="/privacidad.html">Aviso de privacidad</a>
             </div>
         </div>

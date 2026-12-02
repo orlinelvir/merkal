@@ -6,8 +6,8 @@
                 <div class="row align-items-center">
                     <div class="col-lg-3 col-auto d-lg-none dl-block">
                         <div class="mobile-menu">
-                            <button type="button" class="navbar-toggler open-btn">
-                                <span class="sr-only">Toggle navigation</span>
+                            <button type="button" class="navbar-toggler open-btn" aria-label="Abrir menú">
+                                <span class="sr-only">Abrir menú</span>
                                 <span class="icon-bar first-angle"></span>
                                 <span class="icon-bar middle-angle"></span>
                                 <span class="icon-bar last-angle"></span>
@@ -23,7 +23,7 @@
                     </div>
                     <div class="col-lg-6 col-auto px-0">
                         <div id="navbar" class="collapse navbar-collapse navigation-holder">
-                            <button class="menu-close"><i class="ti-close"></i></button>
+                            <button type="button" class="menu-close" aria-label="Cerrar menú"><i class="ti-close"></i></button>
                             <ul class="nav navbar-nav mb-2 mb-lg-0">
                                 <li><a class="{{ 'active' if pageId == 'inicio' }}" href="/index.html">Inicio</a></li>
                                 <li><a class="{{ 'active' if pageId == 'nosotros' }}" href="/nosotros.html">Nosotros</a></li>
@@ -37,8 +37,7 @@
                     <div class="col-lg-3 col-auto">
                         <div class="header-right">
                             <a href="/aplicar.html#formulario" class="btn-solid header-cta">Quiero un local</a>
-                            <!-- NEW ICON -->
-                            <button type="button" class="daider-menu-trigger" id="daiderMenuTrigger">
+                            <button type="button" class="daider-menu-trigger" id="daiderMenuTrigger" aria-label="Abrir menú lateral">
                                 <span></span>
                                 <span></span>
                             </button>
@@ -55,7 +54,7 @@
 <div class="daider-overlay-menu" id="daiderOverlayMenu">
     <div class="daider-overlay-bg" id="daiderOverlayBg"></div>
     <div class="daider-overlay-panel">
-        <button type="button" class="daider-overlay-close" id="daiderOverlayClose">
+        <button type="button" class="daider-overlay-close" id="daiderOverlayClose" aria-label="Cerrar menú lateral">
             <span></span>
             <span></span>
         </button>

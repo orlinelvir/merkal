@@ -10,7 +10,7 @@ description: "¿Tienes un concepto gastronómico? Aplica para tener tu local en 
             <div class="container">
                 <div class="row justify-content-center">
                     <div class="col col-lg-12 col-md-12 col-12">
-                        <div class="wpo-breadcumb-wrap wow fadeInUp" data-wow-delay="0.2s">
+                        <div class="wpo-breadcumb-wrap">
                             <h1>Quiero un local en Merkal</h1>
                             <p>Cuéntanos de tu concepto y te contactamos.</p>
                         </div>
@@ -26,7 +26,10 @@ description: "¿Tienes un concepto gastronómico? Aplica para tener tu local en 
                 <div class="wpo-contact-wrap">
                     <div class="row">
                         <div class="col-lg-12 col-md-12 col-12">
-                            <div class="contact-form-area wow fadeInUp" data-wow-delay="0.6s">
+                            <div class="contact-form-area wow fadeInUp" data-wow-delay="0.3s">
+                                <div class="wpo-section-title-s2">
+                                    <h2>Postula tu concepto</h2>
+                                </div>
                                 <form method="post" class="contact-validation-active" id="contact-form-main">
                                     <div class="row">
                                         <div class="col col-lg-6 col-md-6 col-12">
@@ -86,9 +89,9 @@ description: "¿Tienes un concepto gastronómico? Aplica para tener tu local en 
                                                 <label for="consentimiento">
                                                     <input type="checkbox" name="consentimiento" id="consentimiento"
                                                         required>
-                                                    Acepto que, si mi negocio forma parte de MERKAL, se publiquen su
+                                                    <span>Acepto que, si mi negocio forma parte de MERKAL, se publiquen su
                                                     nombre, logo, fotos y datos de contacto en el sitio web. Leí el
-                                                    <a href="/privacidad.html">Aviso de privacidad</a>.
+                                                    <a href="/privacidad.html">Aviso de privacidad</a>.</span>
                                                 </label>
                                             </div>
                                         </div>
@@ -124,42 +127,56 @@ description: "¿Tienes un concepto gastronómico? Aplica para tener tu local en 
         <!-- end formulario -->
 
         <!-- start contacto -->
-        <section class="wpo-contact-pg-section section-padding" id="contacto">
+        <section class="wpo-contact-pg-section section-padding pt-0" id="contacto">
             <div class="container">
                 <div class="wpo-contact-wrap">
                     <div class="office-info-wrap">
                         <div class="row">
                             <div class="contact-top-card">
+                                <div class="contact-top-left wow fadeInUp" data-wow-delay="0.2s">
+                                    <h2>Consultas generales</h2>
+                                    <p>¿Tienes dudas sobre horarios, eventos o visitas? Atendemos consultas generales por nuestros canales directos.</p>
+                                </div>
                                 <div class="contact-top-right">
-                                    {% if site.whatsapp_atencion %}
                                     <div class="office-info-item wow fadeInUp" data-wow-delay="0.3s">
+                                        <div class="office-info-icon">
+                                            <img src="/assets/images/contact/icon-1.svg" alt="">
+                                        </div>
                                         <div class="office-info-text">
                                             <small>WhatsApp de atención</small>
-                                            <span><a
-                                                    href="https://wa.me/{{ site.whatsapp_atencion }}">{{ site.whatsapp_atencion }}</a></span>
+                                            {% if site.whatsapp_atencion %}
+                                            <span><a href="https://wa.me/{{ site.whatsapp_atencion }}">{{ site.whatsapp_atencion }}</a></span>
+                                            {% else %}
+                                            <span class="dato-pendiente">Próximamente</span>
+                                            {% endif %}
                                         </div>
                                     </div>
-                                    {% endif %}
-                                    {% if site.correo %}
                                     <div class="office-info-item wow fadeInUp" data-wow-delay="0.4s">
+                                        <div class="office-info-icon">
+                                            <img src="/assets/images/contact/icon-2.svg" alt="">
+                                        </div>
                                         <div class="office-info-text">
                                             <small>Correo</small>
+                                            {% if site.correo %}
                                             <span>{{ site.correo }}</span>
+                                            {% else %}
+                                            <span class="dato-pendiente">Próximamente</span>
+                                            {% endif %}
                                         </div>
                                     </div>
-                                    {% endif %}
-                                    {% if site.direccion %}
                                     <div class="office-info-item wow fadeInUp" data-wow-delay="0.5s">
+                                        <div class="office-info-icon">
+                                            <img src="/assets/images/contact/icon-3.svg" alt="">
+                                        </div>
                                         <div class="office-info-text">
                                             <small>Dirección y horario</small>
+                                            {% if site.direccion %}
                                             <span>{{ site.direccion }}{% if site.horario_resumen %} — {{ site.horario_resumen }}{% endif %}</span>
+                                            {% else %}
+                                            <span class="dato-pendiente">Próximamente · Tegucigalpa</span>
+                                            {% endif %}
                                         </div>
                                     </div>
-                                    {% endif %}
-                                    {% if not (site.whatsapp_atencion or site.correo or site.direccion) %}
-                                    <p class="pendiente-aviso">PENDIENTE: datos de contacto del cliente (ver
-                                        Configuración del sitio en /admin).</p>
-                                    {% endif %}
                                 </div>
                             </div>
                         </div>
@@ -167,12 +184,12 @@ description: "¿Tienes un concepto gastronómico? Aplica para tener tu local en 
                     {% if site.mapa_embed_url %}
                     <div class="row">
                         <div class="col-lg-12">
-                            <iframe src="{{ site.mapa_embed_url }}" width="100%" height="400" style="border:0;"
+                            <iframe src="{{ site.mapa_embed_url }}" width="100%" height="400" style="border:0;border-radius:16px;"
                                 allowfullscreen="" loading="lazy"></iframe>
                         </div>
                     </div>
                     {% endif %}
-                    <p>¿Tienes otra consulta? Escríbenos por WhatsApp.</p>
+                    <p class="text-center">¿Tienes otra consulta? Escríbenos por WhatsApp.</p>
                 </div>
             </div>
         </section>

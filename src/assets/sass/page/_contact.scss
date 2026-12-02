@@ -164,7 +164,7 @@
             border-radius: 12px;
             background: $border-color;
             border: 1px solid rgba(20, 35, 52, 0.1);
-            color: $text-color;
+            color: $heading-color;
             padding: 0 20px;
             font-weight: 400;
             font-size: 16px;
@@ -205,6 +205,7 @@
 
             &::placeholder {
                 color: $text-color;
+                opacity: 0.7;
             }
         }
 
@@ -222,6 +223,85 @@
             margin-bottom: 15px;
             color: red;
             font-size: 13px;
+        }
+    }
+}
+
+/* Ajustes Merkal: select, consentimiento y estado pendiente en tarjetas de contacto */
+.wpo-contact-pg-section {
+    .wpo-contact-wrap {
+        max-width: 780px;
+    }
+
+    .office-info-wrap .contact-top-card .contact-top-right .office-info-item {
+        align-items: center;
+
+        .office-info-text .dato-pendiente {
+            color: $theme-accent-text;
+            font-weight: 500;
+            font-size: 16px;
+        }
+
+        .office-info-text a {
+            color: $heading-color;
+
+            &:hover {
+                color: $theme-accent-text;
+            }
+        }
+    }
+
+    .contact-form-area {
+        select.form-control {
+            appearance: none;
+            -webkit-appearance: none;
+            -moz-appearance: none;
+            background-color: $border-color;
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8' fill='none'%3E%3Cpath d='M1 1.5L6 6.5L11 1.5' stroke='%23fff3df' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+            background-repeat: no-repeat;
+            background-position: right 18px center;
+            padding: 12px 44px 12px 20px;
+            line-height: 1.4;
+            height: 50px;
+            color: $heading-color;
+            cursor: pointer;
+
+            &::picker-icon {
+                display: none;
+            }
+
+            option {
+                background-color: $card-bg-color;
+                color: $heading-color;
+            }
+        }
+
+        .consentimiento-item {
+            margin: 10px 0 20px;
+
+            label {
+                display: flex;
+                align-items: flex-start;
+                gap: 12px;
+                font-weight: 400;
+                color: $text-color;
+                cursor: pointer;
+                margin-bottom: 0;
+            }
+
+            input[type="checkbox"] {
+                flex-shrink: 0;
+                width: 18px;
+                height: 18px;
+                margin-top: 4px;
+                accent-color: $theme-primary-color;
+                cursor: pointer;
+            }
+
+            a {
+                color: $theme-accent-text;
+                text-decoration: underline;
+            }
         }
     }
 }

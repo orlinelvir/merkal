@@ -592,7 +592,7 @@
 		>ul li a:active,
 		>ul li a:hover {
 			text-decoration: none;
-			color: $theme-primary-color;
+			color: $theme-accent-text;
 		}
 
 		// style for widther screen
@@ -713,18 +713,18 @@
 				display: block;
 				font-size: 15px;
 				font-size: calc-rem-value(15);
-				color: $heading-color;
+				color: $white;
 				font-weight: 600;
 
 				&:hover,
 				&.active {
-					color: $theme-primary-color;
+					color: $white;
 				}
 			}
 
 			>ul .sub-menu>li:last-child {
 				border-bottom: 0;
-				color: $heading-color;
+				color: $white;
 			}
 
 			>ul>li>.sub-menu a {
@@ -737,11 +737,11 @@
 
 			>ul .menu-item-has-children>a {
 				position: relative;
-				color: $heading-color;
+				color: $white;
 
 				&:hover,
 				&.active {
-					color: $theme-primary-color;
+					color: $white;
 				}
 
 				&:before {
@@ -764,7 +764,7 @@
 				}
 
 				&.rotate {
-					color: $heading-color;
+					color: $white;
 				}
 			}
 		}
@@ -892,7 +892,7 @@
 			z-index: 99;
 			background: none;
 			text-align: center;
-			color: $heading-color;
+			color: $white;
 			border: 0;
 			text-align: center;
 			margin-left: auto;
@@ -902,7 +902,7 @@
 			width: 40px;
 			height: 40px;
 			line-height: 40px;
-			border: 1px solid $heading-color;
+			border: 1px solid $white;
 		}
 
 		/* class for show hide navigation */
@@ -1164,14 +1164,14 @@
 			transition: color 0.25s ease;
 
 			&:hover {
-				color: #ff3b30;
+				color: $theme-accent-text;
 			}
 		}
 
 		&.active {
 
 			a {
-				color: #ff3b30;
+				color: $theme-accent-text;
 			}
 		}
 	}
@@ -1215,9 +1215,10 @@
 	border-radius: 24px;
 }
 
+
 /*--------------------------------------------------------------
 	Ajustes Merkal — menú más largo en español, botón "Quiero un local"
-	y colores de tema claro en el menú móvil.
+	y ajustes de layout móvil en tema oscuro.
 --------------------------------------------------------------*/
 @media (min-width: 992px) {
 	.wpo-site-header #navbar {
@@ -1245,7 +1246,9 @@
 
 .wpo-site-header .header-right .header-cta {
 	margin-top: 0;
-	padding: 12px 28px;
+	margin-right: 10px;
+	border-radius: 25px;
+	padding: 12px 24px;
 	white-space: nowrap;
 	text-transform: none;
 	font-weight: 600;
@@ -1255,8 +1258,9 @@
 	}
 
 	@media (max-width: 575px) {
-		padding: 8px 12px;
+		padding: 8px 14px;
 		font-size: 13px;
+		margin-right: 0;
 	}
 }
 
@@ -1268,5 +1272,33 @@
 
 	.wpo-site-header .header-right {
 		justify-content: flex-end;
+	}
+
+	.wpo-site-header #navbar>ul>li a {
+		color: $heading-color;
+
+		&:hover,
+		&.active {
+			color: $theme-accent-text;
+		}
+	}
+
+	.wpo-site-header #navbar ul a {
+		color: $heading-color;
+
+		&:hover,
+		&.active {
+			color: $theme-accent-text;
+		}
+	}
+}
+
+@media (max-width: 575px) {
+	.wpo-site-header .navigation {
+		padding-right: 12px;
+	}
+
+	.wpo-site-header .navbar-brand img {
+		max-width: 130px;
 	}
 }

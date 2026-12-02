@@ -12,7 +12,7 @@ description: "Explora los locales gastronómicos de MERKAL por categoría."
             <div class="container">
                 <div class="row justify-content-center">
                     <div class="col col-lg-12 col-md-12 col-12">
-                        <div class="wpo-breadcumb-wrap wow fadeInUp" data-wow-delay="0.2s">
+                        <div class="wpo-breadcumb-wrap">
                             <h1>Locales</h1>
                             <p>Más de 60 propuestas gastronómicas conviven bajo un mismo techo en MERKAL.</p>
                         </div>
@@ -26,26 +26,28 @@ description: "Explora los locales gastronómicos de MERKAL por categoría."
         <!-- MODO CATEGORÍAS: menos de {{ umbral }} locales activos todavía. -->
         <div class="wpo-categorie-section section-padding">
             <div class="container">
-                <div class="wpo-section-title-s2 text-center">
+                <div class="wpo-section-title text-center">
+                    <div class="wow fadeInUp" data-wow-delay="0.05s"><span>Categorías</span></div>
                     <h2 class="wow fadeInUp" data-wow-delay="0.1s">Lo que vas a encontrar en Merkal</h2>
                     <p class="wow fadeInUp" data-wow-delay="0.2s">Estamos confirmando los primeros locales. Esto es lo
                         que vas a poder explorar cuando abramos.</p>
                 </div>
-                <div class="row">
+                <div class="row g-4">
                     {% for cat in categorias %}
-                    <div class="col col-lg-3 col-md-4 col-6">
-                        <div class="categorie-card wow fadeInUp" data-wow-delay="0.{{ loop.index }}s">
-                            <div class="categorie-content">
-                                <div class="categorie-text">
-                                    <h3>{{ cat.nombre }}</h3>
-                                </div>
-                            </div>
+                    <div class="col col-lg-3 col-md-4 col-sm-6 col-12">
+                        <div class="categoria-bento-card wow fadeInUp" data-wow-delay="0.1s">
+                            <span class="categoria-bento-index">[{{ "0" + loop.index if loop.index < 10 else loop.index }}]</span>
+                            <h3>{{ cat.nombre }}</h3>
+                            <span class="categoria-bento-tag">Próximamente</span>
                         </div>
                     </div>
                     {% endfor %}
                 </div>
                 <div class="wpo-cta-banda text-center wow fadeInUp" data-wow-delay="0.3s">
-                    <h3>¿Tienes un concepto gastronómico?</h3>
+                    <div class="wpo-section-title">
+                        <div><span>Únete a Merkal</span></div>
+                        <h2>¿Tienes un concepto gastronómico?</h2>
+                    </div>
                     <a href="/aplicar.html#formulario" class="btn-solid">Quiero un local en Merkal</a>
                 </div>
             </div>

@@ -844,7 +844,7 @@ img {
 
 .wpo-page-title,
 .wpo-page-title-s2 {
-  background-image: url(../images/bg-shape.png);
+  background-color: #f7e8cf;
   background-repeat: no-repeat;
   background-size: cover;
   margin: 0 10px;
@@ -2408,7 +2408,7 @@ img {
 }
 .wpo-hero-static .hero-all-item .hero-top h1 {
   margin: 0;
-  color: #282828;
+  color: #68611a;
   font-weight: 700;
   font-size: 236.2px;
   line-height: 100%;
@@ -3950,16 +3950,16 @@ img {
   margin: 0 auto;
 }
 .wpo-studio-value-section .wpo-studio-value-wrap .studio-value-all-item {
-  padding-bottom: 200px;
+  padding-bottom: 40px;
 }
 @media (max-width: 991px) {
   .wpo-studio-value-section .wpo-studio-value-wrap .studio-value-all-item {
-    padding-bottom: 90px;
+    padding-bottom: 30px;
   }
 }
 @media (max-width: 767px) {
   .wpo-studio-value-section .wpo-studio-value-wrap .studio-value-all-item {
-    padding-bottom: 60px;
+    padding-bottom: 20px;
   }
 }
 .wpo-studio-value-section .wpo-studio-value-wrap .studio-value-all-item .wpo-section-title-s2 h2 {
@@ -3980,9 +3980,9 @@ img {
   }
 }
 .wpo-studio-value-section .wpo-studio-value-wrap .studio-value-all-item .studio-value-item .studio-value-content {
-  width: 46%;
+  width: 28%;
 }
-@media (max-width: 575px) {
+@media (max-width: 767px) {
   .wpo-studio-value-section .wpo-studio-value-wrap .studio-value-all-item .studio-value-item .studio-value-content {
     width: 100%;
   }
@@ -4420,6 +4420,164 @@ img {
 
 .wpo-product-section-s3 .hidden {
   display: none;
+}
+
+/* Directorio de locales — Fase 2 (ver locales.njk) */
+.filter-option {
+  cursor: pointer;
+}
+.filter-option.active .filter-name, .filter-option:hover .filter-name {
+  color: #9d5117;
+}
+
+.categoria-chips-mobile {
+  display: none;
+  gap: 10px;
+  overflow-x: auto;
+  padding: 15px 0;
+}
+@media (max-width: 991px) {
+  .categoria-chips-mobile {
+    display: flex;
+  }
+}
+.categoria-chips-mobile .chip {
+  flex: none;
+  border: 1px solid #e3d3b4;
+  background: #ffffff;
+  color: #3d3910;
+  border-radius: 30px;
+  padding: 6px 16px;
+  font-size: 14px;
+  white-space: nowrap;
+}
+.categoria-chips-mobile .chip.active {
+  background: #9d5117;
+  color: #fff3df;
+  border-color: #9d5117;
+}
+
+.buscador-locales {
+  margin-bottom: 25px;
+}
+.buscador-locales .form-control {
+  max-width: 420px;
+}
+
+.local-logo-badge {
+  position: absolute;
+  bottom: 10px;
+  left: 10px;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  border: 2px solid #ffffff;
+  background: #fff;
+  object-fit: contain;
+}
+
+.product-image {
+  position: relative;
+}
+
+#locales-sin-resultados {
+  text-align: center;
+  color: #3d3910;
+  padding: 30px 0;
+}
+
+.wpo-cta-banda {
+  margin-top: 60px;
+  padding: 50px 20px;
+  background: #68611a;
+  border-radius: 10px;
+}
+.wpo-cta-banda h3 {
+  color: #fff3df;
+  margin-bottom: 20px;
+}
+
+.local-detail-modal {
+  background: #ffffff;
+  max-width: 480px;
+  margin: 40px auto;
+  padding: 30px;
+  border-radius: 8px;
+}
+.local-detail-modal .local-detail-header {
+  text-align: center;
+  margin-bottom: 15px;
+}
+.local-detail-modal .local-detail-header h3 {
+  margin: 10px 0 0;
+}
+.local-detail-modal .local-detail-logo {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  object-fit: contain;
+}
+.local-detail-modal .local-detail-meta {
+  list-style: none;
+  margin: 15px 0;
+  padding: 0;
+}
+.local-detail-modal .local-detail-meta li {
+  padding: 4px 0;
+}
+
+/* Home — Fase 2: Comunidad, Evento del mes, Servicios, Ubicación (ver index.njk) */
+.pendiente-aviso {
+  color: #8a2900;
+  font-style: italic;
+  font-size: 14px;
+}
+
+.evento-card {
+  text-align: center;
+  margin-bottom: 30px;
+}
+.evento-card img {
+  border-radius: 8px;
+  margin-bottom: 15px;
+  width: 100%;
+}
+.evento-card span {
+  display: block;
+  color: #3d3910;
+  opacity: 0.7;
+  margin-bottom: 8px;
+}
+
+.evento-destacado {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  align-items: center;
+}
+.evento-destacado img {
+  flex: 1 1 320px;
+  border-radius: 8px;
+}
+.evento-destacado .evento-destacado-content {
+  flex: 1 1 320px;
+}
+
+.servicio-card {
+  text-align: center;
+  padding: 20px;
+}
+.servicio-card i {
+  font-size: 32px;
+  color: #9d5117;
+  margin-bottom: 10px;
+  display: inline-block;
+}
+
+.horario-lista {
+  list-style: none;
+  padding: 0;
+  margin: 15px 0;
 }
 
 /*--------------------------------------------------------------

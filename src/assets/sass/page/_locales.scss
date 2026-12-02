@@ -1,0 +1,176 @@
+/* Directorio de locales — Fase 2 (ver locales.njk) */
+
+.filter-option {
+    cursor: pointer;
+
+    &.active,
+    &:hover {
+        .filter-name {
+            color: $theme-primary-color;
+        }
+    }
+}
+
+.categoria-chips-mobile {
+    display: none;
+    gap: 10px;
+    overflow-x: auto;
+    padding: 15px 0;
+
+    @media(max-width: 991px) {
+        display: flex;
+    }
+
+    .chip {
+        flex: none;
+        border: 1px solid $border-color;
+        background: $card-bg-color;
+        color: $text-color;
+        border-radius: 30px;
+        padding: 6px 16px;
+        font-size: 14px;
+        white-space: nowrap;
+
+        &.active {
+            background: $theme-primary-color;
+            color: $text-color-s2;
+            border-color: $theme-primary-color;
+        }
+    }
+}
+
+.buscador-locales {
+    margin-bottom: 25px;
+
+    .form-control {
+        max-width: 420px;
+    }
+}
+
+.local-logo-badge {
+    position: absolute;
+    bottom: 10px;
+    left: 10px;
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    border: 2px solid $card-bg-color;
+    background: $white;
+    object-fit: contain;
+}
+
+.product-image {
+    position: relative;
+}
+
+#locales-sin-resultados {
+    text-align: center;
+    color: $text-color;
+    padding: 30px 0;
+}
+
+.wpo-cta-banda {
+    margin-top: 60px;
+    padding: 50px 20px;
+    background: $section-bg-color-s2;
+    border-radius: 10px;
+
+    h3 {
+        color: $text-color-s2;
+        margin-bottom: 20px;
+    }
+}
+
+.local-detail-modal {
+    background: $card-bg-color;
+    max-width: 480px;
+    margin: 40px auto;
+    padding: 30px;
+    border-radius: 8px;
+
+    .local-detail-header {
+        text-align: center;
+        margin-bottom: 15px;
+
+        h3 {
+            margin: 10px 0 0;
+        }
+    }
+
+    .local-detail-logo {
+        width: 60px;
+        height: 60px;
+        border-radius: 50%;
+        object-fit: contain;
+    }
+
+    .local-detail-meta {
+        list-style: none;
+        margin: 15px 0;
+        padding: 0;
+
+        li {
+            padding: 4px 0;
+        }
+    }
+}
+
+/* Home — Fase 2: Comunidad, Evento del mes, Servicios, Ubicación (ver index.njk) */
+
+.pendiente-aviso {
+    color: $theme-primary-color-s2;
+    font-style: italic;
+    font-size: 14px;
+}
+
+.evento-card {
+    text-align: center;
+    margin-bottom: 30px;
+
+    img {
+        border-radius: 8px;
+        margin-bottom: 15px;
+        width: 100%;
+    }
+
+    span {
+        display: block;
+        color: $text-color;
+        opacity: .7;
+        margin-bottom: 8px;
+    }
+}
+
+.evento-destacado {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    align-items: center;
+
+    img {
+        flex: 1 1 320px;
+        border-radius: 8px;
+    }
+
+    .evento-destacado-content {
+        flex: 1 1 320px;
+    }
+}
+
+.servicio-card {
+    text-align: center;
+    padding: 20px;
+
+    i {
+        font-size: 32px;
+        color: $theme-primary-color;
+        margin-bottom: 10px;
+        display: inline-block;
+    }
+}
+
+.horario-lista {
+    list-style: none;
+    padding: 0;
+    margin: 15px 0;
+}

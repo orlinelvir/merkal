@@ -1,0 +1,14 @@
+[
+  { "nombre": "Comida rápida", "slug": "comida-rapida" },
+  { "nombre": "Comida típica hondureña", "slug": "tipica" },
+  { "nombre": "Cocina internacional", "slug": "internacional" },
+  { "nombre": "Parrilla y asados", "slug": "parrilla" },
+  { "nombre": "Mariscos", "slug": "mariscos" },
+  { "nombre": "Pizza", "slug": "pizza" },
+  { "nombre": "Postres y dulces", "slug": "postres" },
+  { "nombre": "Cafetería y repostería", "slug": "cafeteria" },
+  { "nombre": "Panadería", "slug": "panaderia" },
+  { "nombre": "Bebidas, bar y coctelería", "slug": "bebidas" },
+  { "nombre": "Vegano, vegetariano y saludable", "slug": "saludable" },
+  { "nombre": "Otros", "slug": "otros" }
+]

@@ -1,7 +1,9 @@
 // wpo-page-title
 .wpo-page-title,
 .wpo-page-title-s2 {
-	background-image: url(../images/bg-shape.png);
+	// bg-shape.png era un placeholder gris de stock (1425×1028, con el texto de
+	// medidas incrustado) que nunca se reemplazó en la plantilla original — se quita.
+	background-color: $section-bg-color;
 	background-repeat: no-repeat;
 	background-size: cover;
 	margin: 0 10px;

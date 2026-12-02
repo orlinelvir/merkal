@@ -48,18 +48,9 @@ description: "¿Tienes un concepto gastronómico? Aplica para tener tu local en 
                                                 <label for="categoria">Tipo de cocina</label>
                                                 <select class="form-control" name="categoria" id="categoria" required>
                                                     <option value="" disabled selected>Selecciona una categoría</option>
-                                                    <option value="comida-rapida">Comida rápida</option>
-                                                    <option value="tipica">Comida típica hondureña</option>
-                                                    <option value="internacional">Cocina internacional</option>
-                                                    <option value="parrilla">Parrilla y asados</option>
-                                                    <option value="mariscos">Mariscos</option>
-                                                    <option value="pizza">Pizza</option>
-                                                    <option value="postres">Postres y dulces</option>
-                                                    <option value="cafeteria">Cafetería y repostería</option>
-                                                    <option value="panaderia">Panadería</option>
-                                                    <option value="bebidas">Bebidas, bar y coctelería</option>
-                                                    <option value="saludable">Vegano, vegetariano y saludable</option>
-                                                    <option value="otros">Otros</option>
+                                                    {% for cat in categorias %}
+                                                    <option value="{{ cat.slug }}">{{ cat.nombre }}</option>
+                                                    {% endfor %}
                                                 </select>
                                             </div>
                                         </div>

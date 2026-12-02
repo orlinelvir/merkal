@@ -244,14 +244,16 @@
         margin: 0 auto;
 
         .studio-value-all-item {
-            padding-bottom: 200px;
+            // Antes 200px/90px/60px: dejaban espacio para la sección de aliados,
+            // oculta hasta tener logos reales (ver nosotros.njk).
+            padding-bottom: 40px;
 
             @media(max-width: 991px) {
-                padding-bottom: 90px;
+                padding-bottom: 30px;
             }
 
             @media(max-width: 767px) {
-                padding-bottom: 60px;
+                padding-bottom: 20px;
             }
 
             .wpo-section-title-s2 {
@@ -274,9 +276,10 @@
                 }
 
                 .studio-value-content {
-                    width: 46%;
+                    // 3 columnas (antes 2, para 4 bloques) — ver Pendientes del cliente / Nuestros pilares.
+                    width: 28%;
 
-                    @media(max-width: 575px) {
+                    @media(max-width: 767px) {
                         width: 100%;
                     }
 

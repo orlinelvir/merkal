@@ -585,4 +585,67 @@
 
     });
 
+    /*------------------------------------------
+        = DIRECTORIO DE LOCALES: filtro, buscador, "mostrar más", modal de detalle
+    -------------------------------------------*/
+    if ($("#grid-locales").length) {
+        $(".local-detail-trigger").magnificPopup({
+            type: "inline",
+            mainClass: "mfp-fade",
+            removalDelay: 160,
+            preloader: false
+        });
+
+        var PAGINA = 12;
+        var categoriaActiva = "todas";
+        var visibles = PAGINA;
+
+        function aplicarFiltros() {
+            var texto = $("#buscador-locales").val().trim().toLowerCase();
+            var coinciden = $(".local-card").filter(function () {
+                var cat = $(this).data("categoria");
+                var nombre = String($(this).data("nombre"));
+                var matchCategoria = categoriaActiva === "todas" || cat === categoriaActiva;
+                var matchTexto = !texto || nombre.indexOf(texto) !== -1;
+                return matchCategoria && matchTexto;
+            });
+
+            $(".local-card").hide();
+            coinciden.slice(0, visibles).show();
+
+            $("#mostrar-mas-locales").toggle(coinciden.length > visibles);
+            $("#locales-sin-resultados").toggle(coinciden.length === 0);
+        }
+
+        $("#filtros-categoria-desktop .filter-option, #filtros-categoria-mobile .chip").on("click", function () {
+            categoriaActiva = $(this).data("categoria");
+            visibles = PAGINA;
+            $("#filtros-categoria-desktop .filter-option").removeClass("active");
+            $("#filtros-categoria-mobile .chip").removeClass("active");
+            $("#filtros-categoria-desktop .filter-option[data-categoria='" + categoriaActiva + "']").addClass("active");
+            $("#filtros-categoria-mobile .chip[data-categoria='" + categoriaActiva + "']").addClass("active");
+            aplicarFiltros();
+        });
+
+        $("#buscador-locales").on("input", function () {
+            visibles = PAGINA;
+            aplicarFiltros();
+        });
+
+        $("#mostrar-mas-locales").on("click", function () {
+            visibles += PAGINA;
+            aplicarFiltros();
+        });
+
+        // locales.html?categoria=slug llega con el filtro ya aplicado (ver index.njk → categorías).
+        var catUrl = new URLSearchParams(window.location.search).get("categoria");
+        if (catUrl) {
+            categoriaActiva = catUrl;
+            $("#filtros-categoria-desktop .filter-option, #filtros-categoria-mobile .chip").removeClass("active");
+            $("#filtros-categoria-desktop .filter-option[data-categoria='" + catUrl + "'], #filtros-categoria-mobile .chip[data-categoria='" + catUrl + "']").addClass("active");
+        }
+
+        aplicarFiltros();
+    }
+
 })(window.jQuery);

@@ -5,16 +5,16 @@ pageId: "locales"
 title: "Locales — MERKAL"
 description: "Explora los locales gastronómicos de MERKAL por categoría."
 ---
+{% set locales_activos = locales | selectattr("estado", "equalto", "activo") | list %}
+{% set umbral = site.umbral_directorio or 6 %}
         <!-- start page-title -->
         <section class="wpo-page-title">
             <div class="container">
                 <div class="row justify-content-center">
                     <div class="col col-lg-12 col-md-12 col-12">
                         <div class="wpo-breadcumb-wrap wow fadeInUp" data-wow-delay="0.2s">
-                            <h1>Road Bikes</h1>
-                            <p>Aero, climbing, time trial, and endurance frames every one wind-tunnel tested and
-                                race-team approved before it reaches
-                                the floor.</p>
+                            <h1>Locales</h1>
+                            <p>Más de 60 propuestas gastronómicas conviven bajo un mismo techo en MERKAL.</p>
                         </div>
                     </div>
                 </div>
@@ -22,152 +22,129 @@ description: "Explora los locales gastronómicos de MERKAL por categoría."
         </section>
         <!-- end page-title -->
 
-        <!-- start product section -->
-        <div class="wpo-product-section-s3 section-padding">
-            <h2 class="hidden">hidden</h2>
+{% if locales_activos | length < umbral %}
+        <!-- MODO CATEGORÍAS: menos de {{ umbral }} locales activos todavía. -->
+        <div class="wpo-categorie-section section-padding">
             <div class="container">
-                <div class="wpo-product-wrap">
-                    <div class="product-all-content">
-                        <div class="product-card wow fadeInUp" data-wow-delay="0.1s">
-                            <div class="product-image">
-                                <img src="assets/images/product/img-1.png" alt="">
-                            </div>
-                            <div class="product-content">
-                                <div class="product-left">
-                                    <h3><a href="/locales.html">Apparel & Gear</a></h3>
-                                    <span>Aero Road</span>
-                                </div>
-                                <div class="product-right">
-                                    <small>$6,450</small>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="product-card wow fadeInUp" data-wow-delay="0.2s">
-                            <div class="product-image">
-                                <img src="assets/images/product/img-2.png" alt="">
-                            </div>
-                            <div class="product-content">
-                                <div class="product-left">
-                                    <h3><a href="/locales.html">Climb Pro Disc</a></h3>
-                                    <span>Climbing</span>
-                                </div>
-                                <div class="product-right">
-                                    <small>$5,190</small>
+                <div class="wpo-section-title-s2 text-center">
+                    <h2 class="wow fadeInUp" data-wow-delay="0.1s">Lo que vas a encontrar en Merkal</h2>
+                    <p class="wow fadeInUp" data-wow-delay="0.2s">Estamos confirmando los primeros locales. Esto es lo
+                        que vas a poder explorar cuando abramos.</p>
+                </div>
+                <div class="row">
+                    {% for cat in categorias %}
+                    <div class="col col-lg-3 col-md-4 col-6">
+                        <div class="categorie-card wow fadeInUp" data-wow-delay="0.{{ loop.index }}s">
+                            <div class="categorie-content">
+                                <div class="categorie-text">
+                                    <h3>{{ cat.nombre }}</h3>
                                 </div>
                             </div>
                         </div>
-                        <div class="product-card wow fadeInUp" data-wow-delay="0.3s">
-                            <div class="product-image">
-                                <img src="assets/images/product/img-3.png" alt="">
-                            </div>
-                            <div class="product-content">
-                                <div class="product-left">
-                                    <h3><a href="/locales.html">TT-1 Race</a></h3>
-                                    <span>Time Trial</span>
-                                </div>
-                                <div class="product-right">
-                                    <small>$8,900</small>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="product-card wow fadeInUp" data-wow-delay="0.4s">
-                            <div class="product-image">
-                                <img src="assets/images/product/img-4.png" alt="">
-                            </div>
-                            <div class="product-content">
-                                <div class="product-left">
-                                    <h3><a href="/locales.html">Aria SL Aero</a></h3>
-                                    <span>Dura-Ace Di2</span>
-                                </div>
-                                <div class="product-right">
-                                    <small>$7,450</small>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="product-card wow fadeInUp" data-wow-delay="0.5s">
-                            <div class="product-image">
-                                <img src="assets/images/product/img-5.png" alt="">
-                            </div>
-                            <div class="product-content">
-                                <div class="product-left">
-                                    <h3><a href="/locales.html">Climb Pro SLX</a></h3>
-                                    <span>Dura-Ace Di2</span>
-                                </div>
-                                <div class="product-right">
-                                    <small>$6,500</small>
+                    </div>
+                    {% endfor %}
+                </div>
+                <div class="wpo-cta-banda text-center wow fadeInUp" data-wow-delay="0.3s">
+                    <h3>¿Tienes un concepto gastronómico?</h3>
+                    <a href="/aplicar.html#formulario" class="btn-solid">Quiero un local en Merkal</a>
+                </div>
+            </div>
+        </div>
+{% else %}
+        <!-- MODO DIRECTORIO COMPLETO: {{ umbral }} o más locales activos. -->
+        <div class="wpo-product-section-s3 section-padding">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-3 col-md-12 col-12 order-lg-1">
+                        <div class="wpo-bike-sidebar">
+                            <div class="filter-widget">
+                                <h3>Categoría</h3>
+                                <div class="filter-item" id="filtros-categoria-desktop">
+                                    <div class="filter-option filter-option--todas active" data-categoria="todas">
+                                        <span class="filter-name">Todas</span>
+                                        <span class="filter-count">({{ locales_activos | length }})</span>
+                                    </div>
+                                    {% for cat in categorias %}
+                                    {% set n = locales_activos | selectattr("categoria", "equalto", cat.slug) | list | length %}
+                                    {% if n > 0 %}
+                                    <div class="filter-option" data-categoria="{{ cat.slug }}">
+                                        <span class="filter-name">{{ cat.nombre }}</span>
+                                        <span class="filter-count">({{ n }})</span>
+                                    </div>
+                                    {% endif %}
+                                    {% endfor %}
                                 </div>
                             </div>
                         </div>
-                        <div class="product-card wow fadeInUp" data-wow-delay="0.6s">
-                            <div class="product-image">
-                                <img src="assets/images/product/img-6.png" alt="">
-                            </div>
-                            <div class="product-content">
-                                <div class="product-left">
-                                    <h3><a href="/locales.html">Climb Pro Disc</a></h3>
-                                    <span>Ultegra Di2</span>
-                                </div>
-                                <div class="product-right">
-                                    <small>$5,900</small>
-                                </div>
-                            </div>
+                    </div>
+                    <div class="col-lg-9 col-md-12 col-12 order-lg-2">
+                        <!-- chips horizontales (móvil) -->
+                        <div class="categoria-chips-mobile" id="filtros-categoria-mobile">
+                            <button type="button" class="chip active" data-categoria="todas">Todas</button>
+                            {% for cat in categorias %}
+                            {% set n = locales_activos | selectattr("categoria", "equalto", cat.slug) | list | length %}
+                            {% if n > 0 %}
+                            <button type="button" class="chip" data-categoria="{{ cat.slug }}">{{ cat.nombre }}</button>
+                            {% endif %}
+                            {% endfor %}
                         </div>
-                        <div class="product-card wow fadeInUp" data-wow-delay="0.7s">
-                            <div class="product-image">
-                                <img src="assets/images/product/img-7.png" alt="">
-                            </div>
-                            <div class="product-content">
-                                <div class="product-left">
-                                    <h3><a href="/locales.html">TT-1 Pro</a></h3>
-                                    <span>Dura-Ace Di2</span>
-                                </div>
-                                <div class="product-right">
-                                    <small>$9,450</small>
-                                </div>
-                            </div>
+
+                        <div class="buscador-locales">
+                            <input type="search" id="buscador-locales" class="form-control"
+                                placeholder="Buscar por nombre o categoría">
                         </div>
-                        <div class="product-card wow fadeInUp" data-wow-delay="0.8s">
-                            <div class="product-image">
-                                <img src="assets/images/product/img-8.png" alt="">
-                            </div>
-                            <div class="product-content">
-                                <div class="product-left">
-                                    <h3><a href="/locales.html">Endurance GX</a></h3>
-                                    <span>105 Di2</span>
+
+                        <div class="product-all-content" id="grid-locales">
+                            {% for local in locales_activos %}
+                            <div class="product-card local-card wow fadeInUp" data-wow-delay="0.1s"
+                                data-categoria="{{ local.categoria }}"
+                                data-nombre="{{ (local.nombre + ' ' + (local.categoria | nombreCategoria)) | lower }}">
+                                <div class="product-image">
+                                    <img src="{{ local.foto_destacada }}" alt="{{ local.nombre }}" loading="lazy">
+                                    {% if local.logo %}<img class="local-logo-badge" src="{{ local.logo }}"
+                                        alt="" loading="lazy">{% endif %}
                                 </div>
-                                <div class="product-right">
-                                    <small>$4,500</small>
+                                <div class="product-content">
+                                    <div class="product-left">
+                                        <h3><a href="#local-detalle-{{ loop.index }}"
+                                                class="local-detail-trigger">{{ local.nombre }}</a></h3>
+                                        <span>{{ local.categoria | nombreCategoria }}</span>
+                                    </div>
                                 </div>
                             </div>
+                            <div id="local-detalle-{{ loop.index }}" class="mfp-hide local-detail-modal">
+                                <div class="local-detail-header">
+                                    {% if local.logo %}<img src="{{ local.logo }}" alt="" class="local-detail-logo">{% endif %}
+                                    <h3>{{ local.nombre }}</h3>
+                                    <span>{{ local.categoria | nombreCategoria }}</span>
+                                </div>
+                                <p>{{ local.descripcion_corta }}</p>
+                                <ul class="local-detail-meta">
+                                    {% if local.horario %}<li><i class="ti-time"></i> {{ local.horario }}</li>{% endif %}
+                                    {% if local.whatsapp %}<li><i class="ti-mobile"></i> <a
+                                            href="https://wa.me/{{ local.whatsapp }}" target="_blank"
+                                            rel="noopener">{{ local.whatsapp }}</a></li>{% endif %}
+                                    {% if local.instagram %}<li><i class="ti-instagram"></i> <a
+                                            href="https://instagram.com/{{ local.instagram }}" target="_blank"
+                                            rel="noopener">{{ local.instagram }}</a></li>{% endif %}
+                                    {% if local.facebook_sitio_web %}<li><i class="ti-world"></i> <a
+                                            href="{{ local.facebook_sitio_web }}" target="_blank"
+                                            rel="noopener">Sitio / Facebook</a></li>{% endif %}
+                                </ul>
+                                {% if local.menu %}<a href="{{ local.menu }}" target="_blank" rel="noopener"
+                                    class="btn-solid">Ver menú (PDF)</a>{% endif %}
+                            </div>
+                            {% endfor %}
                         </div>
-                        <div class="product-card wow fadeInUp" data-wow-delay="0.9s">
-                            <div class="product-image">
-                                <img src="assets/images/product/img-9.png" alt="">
-                            </div>
-                            <div class="product-content">
-                                <div class="product-left">
-                                    <h3><a href="/locales.html">Aria Ti Edition</a></h3>
-                                    <span>Campagnolo Super Record</span>
-                                </div>
-                                <div class="product-right">
-                                    <small>$5,900</small>
-                                </div>
-                            </div>
+
+                        <p id="locales-sin-resultados" style="display:none;">No hay locales en esta categoría
+                            todavía.</p>
+
+                        <div class="text-center">
+                            <button type="button" id="mostrar-mas-locales" class="theme-btn">Mostrar más</button>
                         </div>
                     </div>
                 </div>
             </div>
         </div>
-        <!-- end product section -->
-
-
-        <!-- TEMPORAL (Fase 1): prueba de que /admin alimenta esta página solo.
-             La grilla real de tarjetas con filtros es trabajo de Fase 2. -->
-        <section class="container" style="padding:40px 0;">
-            <h3>Locales cargados desde el panel ({{ locales.length }})</h3>
-            <ul>
-                {% for local in locales %}
-                <li>{{ local.nombre }} — {{ local.categoria }} — {{ local.estado }}</li>
-                {% endfor %}
-            </ul>
-        </section>
+{% endif %}

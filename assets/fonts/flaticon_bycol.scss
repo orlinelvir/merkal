@@ -1,0 +1,320 @@
+$flaticon_bycol-font: "flaticon_bycol";
+
+@font-face {
+    font-family: $flaticon_bycol-font;
+    src: url("./flaticon_bycol.woff2?da7a82cff604fd63ae68b8c4403f4517") format("woff2"),
+        url("./flaticon_bycol.woff?da7a82cff604fd63ae68b8c4403f4517") format("woff"),
+        url("./flaticon_bycol.eot?da7a82cff604fd63ae68b8c4403f4517#iefix") format("embedded-opentype"),
+        url("./flaticon_bycol.ttf?da7a82cff604fd63ae68b8c4403f4517") format("truetype"),
+        url("./flaticon_bycol.svg?da7a82cff604fd63ae68b8c4403f4517#flaticon_bycol") format("svg");
+}
+
+i[class^="flaticon-"]:before,
+i[class*=" flaticon-"]:before {
+    font-family: flaticon_bycol !important;
+    font-style: normal;
+    font-weight: normal !important;
+    font-variant: normal;
+    text-transform: none;
+    line-height: 1;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+$flaticon_bycol-map: (
+    "email": "\f101",
+    "phone": "\f102",
+    "facebook-app-symbol": "\f103",
+    "twitter": "\f104",
+    "linkedin": "\f105",
+    "vimeo": "\f106",
+    "clock": "\f107",
+    "mail": "\f108",
+    "phone-1": "\f109",
+    "magnifying-glass": "\f10a",
+    "bag": "\f10b",
+    "arrow": "\f10c",
+    "right-arrow": "\f10d",
+    "phone-call": "\f10e",
+    "tap": "\f10f",
+    "handshake": "\f110",
+    "gift": "\f111",
+    "fund": "\f112",
+    "first-aid-kit": "\f113",
+    "charity": "\f114",
+    "cardiogram": "\f115",
+    "gift-box": "\f116",
+    "play": "\f117",
+    "arrow-up": "\f118",
+    "shield": "\f119",
+    "order": "\f11a",
+    "return-box": "\f11b",
+    "delivery-truck": "\f11c",
+    "camera": "\f11d",
+    "youtube": "\f11e",
+    "pinterest": "\f11f",
+    "next": "\f120",
+    "shopping-cart": "\f121",
+    "tablet": "\f122",
+    "right-arrow-1": "\f123",
+    "left-arrow": "\f124",
+    "graduation-cap": "\f125",
+    "checklist": "\f126",
+    "medal": "\f127",
+    "check": "\f128",
+    "share": "\f129",
+    "double-quotes": "\f12a",
+    "star": "\f12b",
+    "heart": "\f12c",
+    "user": "\f12d",
+    "chat": "\f12e",
+    "menu": "\f12f",
+    "maps-and-flags": "\f130",
+    "pawprint": "\f131",
+    "dog": "\f132",
+    "cat-bath": "\f133",
+    "donation": "\f134",
+    "global-distribution": "\f135",
+    "time-left": "\f136",
+    "right-arrow-2": "\f137",
+    "calendar": "\f138",
+    "home-address": "\f139",
+    "mail-1": "\f13a",
+    "edit": "\f13b",
+);
+
+.flaticon-email:before {
+    content: map-get($flaticon_bycol-map, "email");
+}
+
+.flaticon-phone:before {
+    content: map-get($flaticon_bycol-map, "phone");
+}
+
+.flaticon-facebook-app-symbol:before {
+    content: map-get($flaticon_bycol-map, "facebook-app-symbol");
+}
+
+.flaticon-twitter:before {
+    content: map-get($flaticon_bycol-map, "twitter");
+}
+
+.flaticon-linkedin:before {
+    content: map-get($flaticon_bycol-map, "linkedin");
+}
+
+.flaticon-vimeo:before {
+    content: map-get($flaticon_bycol-map, "vimeo");
+}
+
+.flaticon-clock:before {
+    content: map-get($flaticon_bycol-map, "clock");
+}
+
+.flaticon-mail:before {
+    content: map-get($flaticon_bycol-map, "mail");
+}
+
+.flaticon-phone-1:before {
+    content: map-get($flaticon_bycol-map, "phone-1");
+}
+
+.flaticon-magnifying-glass:before {
+    content: map-get($flaticon_bycol-map, "magnifying-glass");
+}
+
+.flaticon-bag:before {
+    content: map-get($flaticon_bycol-map, "bag");
+}
+
+.flaticon-arrow:before {
+    content: map-get($flaticon_bycol-map, "arrow");
+}
+
+.flaticon-right-arrow:before {
+    content: map-get($flaticon_bycol-map, "right-arrow");
+}
+
+.flaticon-phone-call:before {
+    content: map-get($flaticon_bycol-map, "phone-call");
+}
+
+.flaticon-tap:before {
+    content: map-get($flaticon_bycol-map, "tap");
+}
+
+.flaticon-handshake:before {
+    content: map-get($flaticon_bycol-map, "handshake");
+}
+
+.flaticon-gift:before {
+    content: map-get($flaticon_bycol-map, "gift");
+}
+
+.flaticon-fund:before {
+    content: map-get($flaticon_bycol-map, "fund");
+}
+
+.flaticon-first-aid-kit:before {
+    content: map-get($flaticon_bycol-map, "first-aid-kit");
+}
+
+.flaticon-charity:before {
+    content: map-get($flaticon_bycol-map, "charity");
+}
+
+.flaticon-cardiogram:before {
+    content: map-get($flaticon_bycol-map, "cardiogram");
+}
+
+.flaticon-gift-box:before {
+    content: map-get($flaticon_bycol-map, "gift-box");
+}
+
+.flaticon-play:before {
+    content: map-get($flaticon_bycol-map, "play");
+}
+
+.flaticon-arrow-up:before {
+    content: map-get($flaticon_bycol-map, "arrow-up");
+}
+
+.flaticon-shield:before {
+    content: map-get($flaticon_bycol-map, "shield");
+}
+
+.flaticon-order:before {
+    content: map-get($flaticon_bycol-map, "order");
+}
+
+.flaticon-return-box:before {
+    content: map-get($flaticon_bycol-map, "return-box");
+}
+
+.flaticon-delivery-truck:before {
+    content: map-get($flaticon_bycol-map, "delivery-truck");
+}
+
+.flaticon-camera:before {
+    content: map-get($flaticon_bycol-map, "camera");
+}
+
+.flaticon-youtube:before {
+    content: map-get($flaticon_bycol-map, "youtube");
+}
+
+.flaticon-pinterest:before {
+    content: map-get($flaticon_bycol-map, "pinterest");
+}
+
+.flaticon-next:before {
+    content: map-get($flaticon_bycol-map, "next");
+}
+
+.flaticon-shopping-cart:before {
+    content: map-get($flaticon_bycol-map, "shopping-cart");
+}
+
+.flaticon-tablet:before {
+    content: map-get($flaticon_bycol-map, "tablet");
+}
+
+.flaticon-right-arrow-1:before {
+    content: map-get($flaticon_bycol-map, "right-arrow-1");
+}
+
+.flaticon-left-arrow:before {
+    content: map-get($flaticon_bycol-map, "left-arrow");
+}
+
+.flaticon-graduation-cap:before {
+    content: map-get($flaticon_bycol-map, "graduation-cap");
+}
+
+.flaticon-checklist:before {
+    content: map-get($flaticon_bycol-map, "checklist");
+}
+
+.flaticon-medal:before {
+    content: map-get($flaticon_bycol-map, "medal");
+}
+
+.flaticon-check:before {
+    content: map-get($flaticon_bycol-map, "check");
+}
+
+.flaticon-share:before {
+    content: map-get($flaticon_bycol-map, "share");
+}
+
+.flaticon-double-quotes:before {
+    content: map-get($flaticon_bycol-map, "double-quotes");
+}
+
+.flaticon-star:before {
+    content: map-get($flaticon_bycol-map, "star");
+}
+
+.flaticon-heart:before {
+    content: map-get($flaticon_bycol-map, "heart");
+}
+
+.flaticon-user:before {
+    content: map-get($flaticon_bycol-map, "user");
+}
+
+.flaticon-chat:before {
+    content: map-get($flaticon_bycol-map, "chat");
+}
+
+.flaticon-menu:before {
+    content: map-get($flaticon_bycol-map, "menu");
+}
+
+.flaticon-maps-and-flags:before {
+    content: map-get($flaticon_bycol-map, "maps-and-flags");
+}
+
+.flaticon-pawprint:before {
+    content: map-get($flaticon_bycol-map, "pawprint");
+}
+
+.flaticon-dog:before {
+    content: map-get($flaticon_bycol-map, "dog");
+}
+
+.flaticon-cat-bath:before {
+    content: map-get($flaticon_bycol-map, "cat-bath");
+}
+
+.flaticon-donation:before {
+    content: map-get($flaticon_bycol-map, "donation");
+}
+
+.flaticon-global-distribution:before {
+    content: map-get($flaticon_bycol-map, "global-distribution");
+}
+
+.flaticon-time-left:before {
+    content: map-get($flaticon_bycol-map, "time-left");
+}
+
+.flaticon-right-arrow-2:before {
+    content: map-get($flaticon_bycol-map, "right-arrow-2");
+}
+
+.flaticon-calendar:before {
+    content: map-get($flaticon_bycol-map, "calendar");
+}
+
+.flaticon-home-address:before {
+    content: map-get($flaticon_bycol-map, "home-address");
+}
+
+.flaticon-mail-1:before {
+    content: map-get($flaticon_bycol-map, "mail-1");
+}
+
+.flaticon-edit:before {
+    content: map-get($flaticon_bycol-map, "edit");
+}

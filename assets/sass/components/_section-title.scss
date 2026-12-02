@@ -1,0 +1,94 @@
+.wpo-section-title,
+.wpo-section-title-s2 {
+	text-align: center;
+	margin-bottom: 50px;
+
+	@include media-query(991px) {
+		margin-bottom: 30px;
+	}
+
+	h2 {
+		margin: 0;
+		font-weight: 600;
+		font-size: 48px;
+		line-height: 91%;
+		padding-top: 15px;
+
+		@media(max-width:991px) {
+			font-size: 40px;
+		}
+
+		@media(max-width:575px) {
+			font-size: 35px;
+		}
+
+		@media(max-width:425px) {
+			font-size: 30px;
+		}
+	}
+
+	span {
+		font-weight: 600;
+		font-size: 16px;
+		line-height: 100%;
+		letter-spacing: 0.32px;
+		font-family: $heading-font;
+		color: $heading-color;
+		position: relative;
+
+		@media(max-width:767px) {
+			font-size: 15px;
+			padding-bottom: 10px;
+		}
+
+		&::before {
+			position: absolute;
+			content: "";
+			right: -15px;
+			top: 6px;
+			width: 7px;
+			height: 7px;
+			background-color: $theme-primary-color;
+			border-radius: 50%;
+
+			@media(max-width:767px) {}
+		}
+	}
+
+	.title-btn {
+		padding-top: 30px;
+
+		@media(max-width:991px) {
+			padding-top: 15px;
+		}
+
+		.theme-btn {
+			@media(max-width:991px) {
+				justify-content: center;
+			}
+		}
+	}
+
+	p {
+		margin: 0;
+		color: $text-color;
+		padding-top: 10px;
+		font-weight: 400;
+		font-size: 18px;
+		line-height: 145%;
+		max-width: 530px;
+
+		@media(max-width:767px) {
+			font-size: 16px;
+			line-height: 135%;
+		}
+	}
+}
+
+.wpo-section-title-s2 {
+	text-align: start;
+
+	@media(max-width:991px) {
+		text-align: center;
+	}
+}

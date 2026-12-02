@@ -1,0 +1,262 @@
+/*===============================
+10.0 Confirmation Order Page
+================================*/
+
+/* Confirmation Order Section */
+.wpo-confirmation-order-area {
+    .confirmation-order-wrap {
+        position: relative;
+        z-index: 1;
+
+        ul {
+            list-style: none;
+        }
+    }
+
+    h2 {
+        margin: 0;
+        font-weight: 600;
+        font-size: 20px;
+        line-height: 91%;
+
+        @media(max-width:575px) {
+            font-size: 18px;
+            line-height: 115%;
+        }
+    }
+
+    .create-account-info {
+        position: relative;
+        display: flex;
+        justify-content: space-between;
+        max-width: 500px;
+        gap: 10px;
+
+        span {
+            margin: 0;
+            padding-bottom: 15px;
+            display: block;
+            font-weight: 600;
+            font-size: 16px;
+            line-height: 100%;
+            letter-spacing: 0.32%;
+            color: $heading-color;
+            font-family: $heading-font;
+        }
+
+        ul {
+            li {
+                color: $text-color;
+                padding-bottom: 3px;
+                font-weight: 400;
+                font-size: 16px;
+                line-height: 155%;
+
+                &:last-child {
+                    padding-bottom: 0;
+                }
+            }
+        }
+    }
+
+    .confirmation-order-item {
+        background: $card-bg-color;
+        margin-bottom: 20px;
+        border-radius: 16px;
+        padding: 40px;
+
+        &:last-child {
+            margin-bottom: 0;
+        }
+
+        @media(max-width:1199px) {
+            padding: 30px;
+        }
+
+        @media(max-width:575px) {
+            padding: 25px 15px;
+        }
+    }
+
+    .order-title {
+        padding-bottom: 30px;
+        display: flex;
+        justify-content: space-between;
+
+        @media(max-width:575px) {
+            padding-bottom: 20px;
+        }
+    }
+
+    .bottom-order-item {
+        .bottom-order-text {
+            p {
+                margin: 0;
+                font-weight: 600;
+                font-size: 16px;
+                line-height: 100%;
+                letter-spacing: 0.32px;
+                color: $heading-color;
+                font-family: $heading-font;
+            }
+        }
+
+        span {
+            font-weight: 500;
+            font-size: 16px;
+            line-height: 145%;
+            color: $heading-color;
+        }
+
+        .bottom-order-card {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            max-width: 675px;
+            padding-bottom: 40px;
+
+            @media(max-width:375px) {
+                display: block;
+                text-align: start;
+            }
+
+            &:last-child {
+                padding-bottom: 0;
+            }
+
+            .bottom-order-content {
+                display: flex;
+                align-items: center;
+                gap: 20px;
+
+                @media(max-width:375px) {
+                    display: block;
+                }
+
+                .order-image {
+                    background-color: $heading-color;
+                    border-radius: 24px;
+
+                    @media(max-width:375px) {
+                        max-width: 150px;
+                        margin-bottom: 10px;
+                        text-align: center;
+                    }
+
+                    img {
+                        max-width: 100px;
+                    }
+                }
+            }
+        }
+    }
+
+    // shipping-card
+    .shipping-card {
+
+        .shipping-item {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 20px 0;
+            border-bottom: 1px solid $border-color;
+
+            @media(max-width:575px) {
+                padding: 15px 0;
+            }
+
+            &:first-child {
+                padding-top: 0;
+            }
+
+            input {
+                margin-top: 5px;
+                accent-color: $theme-primary-color;
+                cursor: pointer;
+                color: $theme-primary-color;
+            }
+
+            .option-text {
+                display: flex;
+                justify-content: space-between;
+                align-items: start;
+                gap: 15px;
+
+                .text {
+                    color: $heading-color;
+                    padding-bottom: 5px;
+                    display: block;
+                    cursor: pointer;
+                    font-weight: 500;
+                    font-size: 16px;
+                    line-height: 145%;
+                }
+
+                small {
+                    margin: 0;
+                    font-weight: 400;
+                    font-size: 16px;
+                    line-height: 155%;
+                    cursor: pointer;
+                    color: $text-color;
+
+                }
+            }
+        }
+    }
+
+    .cout-order-area {
+        @media(max-width:991px) {
+            padding-top: 20px;
+        }
+
+        .oreder-item {
+            border-radius: 16px;
+            background-color: $card-bg-color;
+            padding: 50px 40px;
+
+            @media(max-width:1199px) {
+                padding: 35px 25px;
+            }
+
+            @media(max-width:575px) {
+                padding: 25px 15px;
+            }
+
+            h2 {
+                margin-bottom: 25px;
+            }
+
+            ul {
+                li {
+                    display: flex;
+                    justify-content: space-between;
+                    color: $text-color;
+                    padding-bottom: 20px;
+                    font-weight: 500;
+                    font-size: 16px;
+                    line-height: 145%;
+                }
+
+                .o-bottom {
+                    border-top: 1px solid $border-color;
+                    font-weight: 500;
+                    font-size: 20px;
+                    line-height: 123%;
+                    color: $text-color;
+                    padding-top: 20px;
+                    padding-bottom: 0;
+                    font-family: $heading-font;
+                    color: $heading-color;
+                    font-weight: 600;
+                    font-size: 20px;
+                    line-height: 91%;
+
+                    @media(max-width:575px) {
+                        font-size: 18px;
+                    }
+                }
+            }
+        }
+    }
+}

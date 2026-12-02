@@ -1,0 +1,62 @@
+/*---------------------------
+	Fonts
+----------------------------*/
+
+@import url('https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,100..900;1,100..900&display=swap');
+
+@font-face {
+	font-family: 'ClashDisplay';
+	font-style: normal;
+	font-weight: 600;
+	src: local('ClashDisplay-Semibold'),
+		url('../fonts/ClashDisplay-Semibold.woff') format('woff');
+}
+
+@font-face {
+	font-family: 'ClashDisplay';
+	font-style: normal;
+	font-weight: 600;
+	src: local('ClashDisplay-Semibold'),
+		url('../fonts/ClashDisplay-Semibold.woff2') format('woff');
+}
+
+@font-face {
+	font-family: 'ClashDisplay';
+	font-style: normal;
+	font-weight: 600;
+	src: local('ClashDisplay-Semibold'),
+		url('../fonts/ClashDisplay-Semibold.woff') format('woff');
+}
+
+@font-face {
+	font-family: 'ClashDisplay';
+	font-style: normal;
+	font-weight: 700;
+	src: local('ClashDisplay-Bold'),
+		url('../fonts/ClashDisplay-Bold.woff2') format('woff');
+}
+
+
+// fonts
+$base-font-size: 18;
+$base-font: "Inter Tight";
+$heading-font: "ClashDisplay";
+
+// color
+$dark-gray: #444444; //
+$body-color: #000;
+$white: #fff; //
+$light: #5C5C5C;
+$black: #000; //
+$small-black: #333333; //
+
+$theme-primary-color: #FF5A1F; //
+$theme-primary-color-s2: #A75D5D; //
+$body-bg-color: #0D0D0D; //
+$section-bg-color: #121212; //
+$section-bg-color-s2: #EBECE6; ////
+$card-bg-color: #1A1A1A; //
+$text-color: #A8A8A2; //
+$text-color-s2: #3E2723; //
+$heading-color: #F5F5F0; //
+$border-color: #2A2A28; //

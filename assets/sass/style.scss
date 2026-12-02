@@ -1,0 +1,92 @@
+/*------------------------------------------------------------------
+[Master Stylesheet]
+Theme Name:   Bycol - Bike Shop HTML Template
+Version:        1.0.0
+-------------------------------------------------------------------*/
+
+/*--------------------------------------------------------------
+>>> TABLE OF CONTENTS:
+----------------------------------------------------------------
+
+1.0 General
+   1.1 Theme Reset Style
+   1.2 Global Elements
+
+2.0 Header
+   2.1 Navigation 
+
+3.0 Home Page One
+   3.1 Hero Static Section
+   3.2 Categorie Section
+   3.3 Product Section
+   3.4 Why Choose Section
+   3.5 Best Seller Section
+   3.6 Spotlight Section
+   3.7 Beyond Sale Section
+
+4.0 Footer
+
+5.0 About Page
+
+6.0 Bike Page
+
+7.0 Blog Page
+
+8.0 Blog Single Page
+
+9.0 Checkout Page
+
+10.0 Confirmation Order Page
+
+11.0 Product Single Page
+
+12.0 Contact Page
+
+13.0 404 Error Page 
+
+
+----------------------------------------------------------------*/
+
+/*---------------------------------------------------------------
+1.0 General
+----------------------------------------------------------------*/
+
+// helpers
+@import "helpers/variables";
+@import "helpers/functions";
+@import "helpers/mixins";
+
+// base
+@import "base/base";
+
+
+// components
+@import "components/section-title";
+@import "components/bike-sidebar";
+@import "components/buttons";
+@import "components/form";
+@import "components/social-links";
+@import "components/page-title";
+@import "components/preloader";
+@import "components/pagination";
+
+// layout
+@import "layout/header";
+@import "layout/hero-slider";
+@import "layout/footer";
+
+// components
+@import "components/sticky-header";
+
+
+// page
+@import "page/home-default";
+@import "page/_about";
+@import "page/_contact";
+@import "page/_blog";
+@import "page/_blog-single";
+@import "page/_product-single";
+@import "page/_bike";
+@import "page/_checkout";
+@import "page/_confirmation";
+@import "page/_error-404";

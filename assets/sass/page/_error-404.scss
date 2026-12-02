@@ -1,0 +1,100 @@
+/*--------------------------------------------------------------
+13.0 404 Error Page
+--------------------------------------------------------------*/
+/* Error Section */
+.error-404-section {
+    text-align: center;
+
+    .error {
+        img {
+            width: 100%;
+            max-width: 600px;
+        }
+    }
+
+    .error-message {
+        margin-top: 50px;
+        padding: 0 290px;
+
+        @include media-query(1399px) {
+            padding: 0 150px;
+        }
+
+        @include media-query(1199px) {
+            padding: 0 100px;
+        }
+
+        @include media-query(991px) {
+            padding: 0 15px;
+            margin-top: 30px;
+        }
+
+        @include media-query(767px) {
+            padding: 0;
+        }
+
+        h2 {
+            font-size: 60px;
+            line-height: 105%;
+            font-weight: 600;
+            font-size: calc-rem-value(60);
+            margin-bottom: 30px;
+            text-transform: capitalize;
+
+            @include media-query(1199px) {
+                font-size: 55px;
+                font-size: calc-rem-value(55);
+            }
+
+            @include media-query(991px) {
+                font-size: 50px;
+                font-size: calc-rem-value(50);
+                margin-bottom: 20px;
+            }
+
+            @include media-query(575px) {
+                font-size: 40px;
+                font-size: calc-rem-value(40);
+            }
+
+            @include media-query(425px) {
+                font-size: 35px;
+                font-size: calc-rem-value(35);
+            }
+        }
+
+        p {
+            margin-bottom: 30px;
+            font-size: 20px;
+            line-height: 140%;
+            font-weight: 400;
+            color: $text-color;
+
+            @include media-query(991px) {
+                font-size: 18px;
+                font-size: calc-rem-value(18);
+                margin-bottom: 20px;
+            }
+
+            @include media-query(575px) {
+                font-size: 16px;
+                font-size: calc-rem-value(16);
+                margin-bottom: 20px;
+            }
+        }
+
+        .theme-btn {
+            justify-content: center;
+            display: inline-block;
+            padding: 18px 30px;
+            background-color: $heading-color;
+            border-radius: 24px;
+            color: $body-bg-color;
+
+            &:hover {
+                background-color: $theme-primary-color;
+                color: $heading-color;
+            }
+        }
+    }
+}

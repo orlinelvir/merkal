@@ -1,0 +1,114 @@
+/*------------------------------------
+	Bike sidebar
+------------------------------------*/
+.wpo-bike-sidebar {
+
+	@media(max-width:991px) {
+		margin-top: 50px;
+	}
+
+	.filter-item {
+		margin-bottom: 52px;
+
+		&:last-child {
+			margin-bottom: 0;
+		}
+
+		h4 {
+			margin: 0;
+			color: $heading-color;
+			font-weight: 600;
+			font-size: 16px;
+			line-height: 100%;
+			letter-spacing: 0.32px;
+			margin-bottom: 20px;
+		}
+	}
+
+	.filter-option {
+		display: flex;
+		align-items: center;
+		gap: 9px;
+		position: relative;
+		margin-bottom: 17px;
+		color: $text-color;
+		cursor: pointer;
+		font-weight: 500;
+		font-size: 16px;
+		line-height: 145%;
+
+		&:last-child {
+			margin-bottom: 0;
+		}
+
+		input {
+			position: absolute;
+			width: 0;
+			height: 0;
+			opacity: 0;
+			visibility: hidden;
+
+			&:checked+.check-box {
+				background: $heading-color;
+				border-color: $heading-color;
+
+				&::after {
+					opacity: 1;
+					transform: rotate(45deg) scale(1);
+				}
+			}
+
+			&:checked~.filter-name {
+				color: $heading-color;
+			}
+		}
+
+		.check-box {
+			width: 16px;
+			height: 16px;
+			flex: 0 0 17px;
+			display: inline-block;
+			position: relative;
+			border: 1px solid #555;
+			border-radius: 3px;
+			background: transparent;
+			transition: all .2s ease;
+
+			&::after {
+				content: "";
+				position: absolute;
+				width: 5px;
+				height: 9px;
+				left: 5px;
+				top: 2px;
+				border-right: 2px solid #111;
+				border-bottom: 2px solid #111;
+				opacity: 0;
+				transform: rotate(45deg) scale(0);
+				transition: all .15s ease;
+			}
+		}
+
+		.filter-name {
+			white-space: nowrap;
+			transition: color .2s ease;
+		}
+
+		.filter-count {
+			color: #656565;
+			font-size: 14px;
+			margin-left: 1px;
+		}
+
+		&:hover {
+			.filter-name {
+				color: #d7d7d7;
+			}
+
+			.check-box {
+				border-color: #777;
+			}
+		}
+	}
+
+}

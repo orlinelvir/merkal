@@ -1,0 +1,174 @@
+/*--------------------------------------------------------------
+6.0 Bike Page
+--------------------------------------------------------------*/
+.wpo-bike-page {
+    .hidden {
+        display: none;
+    }
+
+    .container-fluid {
+        max-width: 1420px;
+
+        @media (max-width:991px) {
+            max-width: 720px;
+            margin: 0 auto;
+        }
+    }
+
+    .sorting-section {
+        padding-bottom: 20px;
+
+
+        ul {
+            display: flex;
+            justify-content: space-between;
+            list-style: none;
+            align-items: center;
+            flex-wrap: wrap;
+
+            @media(max-width:425px) {
+                flex-direction: column;
+                align-items: start;
+            }
+
+            li {
+                color: $text-color;
+                font-weight: 500;
+                font-size: 16px;
+                line-height: 145%;
+                display: flex;
+                align-items: center;
+                gap: 5px;
+
+                @media(max-width:425px) {
+                    margin-bottom: 10px;
+                }
+
+                small {
+                    color: $heading-color;
+                }
+
+                strong {
+                    display: block;
+                    padding-right: 10px;
+                    color: $text-color;
+                    font-weight: 500;
+                    font-size: 16px;
+                    line-height: 145%;
+                }
+
+                .select {
+                    color: $heading-color;
+                }
+            }
+        }
+
+        .nice-select {
+            background-color: $card-bg-color;
+            border: 1px solid $border-color;
+            color: $heading-color;
+            padding-right: 40px;
+            padding-left: 30px;
+
+            &.option {
+                height: 30px;
+            }
+
+            ul {
+                display: block;
+            }
+
+            &::after {
+                width: 7px;
+                height: 7px;
+                border-bottom: 2px solid $heading-color;
+                border-right: 2px solid $heading-color;
+            }
+
+            .list {
+                background: rgba(26, 26, 26, 0.75);
+                box-shadow: 8px 8px 24px 0px rgba(0, 0, 0, 0.25);
+                backdrop-filter: blur(20px);
+
+                li {
+                    color: $text-color;
+                }
+            }
+
+            .option:hover {
+                color: red;
+                color: $heading-color;
+                background-color: $body-bg-color;
+            }
+        }
+    }
+
+    .nice-select .option.focus,
+    .nice-select .option.selected.focus {
+        color: $heading-color;
+        background-color: transparent;
+
+    }
+
+}
+
+.wpo-product-section-s2,
+.wpo-product-section-s3 {
+    background-image: none;
+    margin: 0;
+    border-radius: 0;
+
+    .wpo-product-wrap {
+
+        .product-all-content {
+            padding: 0;
+            gap: 20px;
+            flex-wrap: wrap;
+
+            .product-card {
+                width: 31.95%;
+                position: relative;
+                z-index: 1;
+
+                @media(max-width:1325px) {
+                    width: 31.65%;
+                }
+
+                @media(max-width:1199px) {
+                    width: 48.50%;
+                }
+
+                @media(max-width:767px) {
+                    width: 47.80%;
+                }
+
+                @media(max-width:575px) {
+                    width: 100%;
+                }
+
+                .s3 {
+                    .new {
+                        background-color: #3D7FFF;
+                    }
+                }
+
+                .s2 {
+                    .new {
+                        background-color: #D9B26B;
+                    }
+                }
+            }
+
+            .product-card:nth-child(2),
+            .product-card:last-child {
+                margin-top: 0;
+            }
+        }
+    }
+}
+
+.wpo-product-section-s3 {
+    .hidden {
+        display: none;
+    }
+}

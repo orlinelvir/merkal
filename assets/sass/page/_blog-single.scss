@@ -1,0 +1,275 @@
+/*======================================
+8.0 Blog Single Page
+ =======================================*/
+
+/* Blog Single Section*/
+.wpo-blog-single-section {
+    .wpo-blog-content {
+        position: relative;
+        z-index: 1;
+    }
+
+    .blog-top {
+        padding-top: 20px;
+
+        small {
+            font-weight: 500;
+            font-size: 14px;
+            line-height: 124%;
+            text-transform: uppercase;
+            color: $text-color;
+        }
+    }
+
+    .format-standard-image {
+        max-width: 640px;
+        margin: 0 auto;
+        margin-bottom: 50px;
+
+        span {
+            font-weight: 400;
+            font-size: 24px;
+            line-height: 125%;
+            color: $text-color;
+
+            @media(max-width: 767px) {
+                font-size: 21px;
+                line-height: 115%;
+            }
+        }
+
+        .blog-single-top {
+            margin-bottom: 30px;
+
+            @media(max-width: 575px) {
+                margin-bottom: 30px;
+            }
+
+            .blog-text-shpe {
+                display: flex;
+                align-items: center;
+                gap: 20px;
+                padding-top: 20px;
+
+                @media(max-width: 500px) {
+                    flex-direction: column;
+                    align-items: start;
+                    gap: 10px;
+                }
+
+                span {
+                    font-weight: 600;
+                    line-height: 105%;
+                    color: $heading-color;
+                    font-family: $heading-font;
+                }
+
+                .top-shspe {
+
+                    img {
+                        width: 55px;
+                        border-radius: 0;
+                    }
+                }
+            }
+
+            img {
+                border-radius: 12px;
+                width: 100%;
+            }
+
+            .image {
+                position: relative;
+                z-index: 111;
+
+                .social-icon {
+                    position: absolute;
+                    bottom: 20px;
+                    left: 20px;
+                    z-index: 111;
+
+                    @include media-query(440px) {
+                        bottom: 10px;
+                        left: 10px;
+                    }
+
+                    ul {
+                        display: flex;
+                        gap: 15px;
+
+                        li {
+                            color: $body-bg-color;
+                            font-size: 20px;
+
+                            @include media-query(575px) {
+                                font-size: 16px;
+                            }
+
+                            a {
+                                color: $heading-color;
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+
+    p {
+        margin: 0;
+        font-weight: 400;
+        font-size: 18px;
+        line-height: 145%;
+        padding-bottom: 20px;
+        letter-spacing: -0.16px;
+        color: $text-color;
+
+        @include media-query(575px) {
+            font-size: 16px;
+            line-height: 135%;
+        }
+
+        &:last-child {
+            padding-bottom: 0;
+        }
+    }
+
+    .blog-card {
+        display: flex;
+        background-color: $card-bg-color;
+        border-radius: 24px;
+        padding: 45px;
+        gap: 40px;
+        max-width: 640px;
+        margin: 0 auto;
+        margin-bottom: 50px;
+
+        @include media-query(767px) {
+            padding: 30px;
+            gap: 20px;
+        }
+
+        @include media-query(425px) {
+            flex-direction: column;
+        }
+    }
+
+    h3 {
+        margin: 0;
+        max-width: 450px;
+        font-weight: 600;
+        font-size: 24px;
+        line-height: 105%;
+
+        @include media-query(767px) {
+            font-size: 21px;
+        }
+    }
+
+    .post {
+        max-width: 640px;
+        margin: 0 auto;
+        margin-bottom: 50px;
+
+        &:last-child {
+            margin-bottom: 0;
+        }
+
+        span {
+            font-weight: 600;
+            font-size: 20px;
+            line-height: 91%;
+            font-family: $heading-font;
+            color: $heading-color;
+            display: block;
+            padding-bottom: 15px;
+        }
+
+        h2 {
+            margin: 0;
+            font-weight: 600;
+            font-size: 40px;
+            line-height: 100%;
+            letter-spacing: -0.16px;
+            margin-bottom: 20px;
+
+
+            @include media-query(991px) {
+                font-size: 35px;
+            }
+
+            @include media-query(575px) {
+                font-size: 30px;
+            }
+        }
+
+        .blog-list {
+            padding-top: 10px;
+            padding-bottom: 30px;
+
+            &:last-child {
+                padding-bottom: 0;
+            }
+
+            ul {
+                li {
+                    padding-bottom: 5px;
+                    padding-left: 20px;
+                    position: relative;
+                    color: $text-color;
+                    font-weight: 400;
+                    font-size: 18px;
+                    line-height: 155%;
+
+                    @include media-query(575px) {
+                        font-size: 16px;
+                        line-height: 140%;
+                    }
+
+                    &:last-child {
+                        padding-bottom: 0;
+                    }
+
+                    &::after {
+                        position: absolute;
+                        content: '';
+                        top: 10px;
+                        left: 0;
+                        width: 6px;
+                        height: 6px;
+                        border-radius: 50%;
+                        background: $text-color;
+                    }
+                }
+            }
+        }
+    }
+
+    .blog-content-image {
+        max-width: 860px;
+        margin: 0 auto;
+        text-align: center;
+        margin-bottom: 50px;
+
+        .text {
+            padding-top: 10px;
+
+            p {
+                margin: 0;
+                background-color: #2E2A38;
+                font-weight: 500;
+                font-size: 16px;
+                line-height: 135%;
+                display: inline-block;
+                padding: 5px 12px;
+                border-radius: 37px;
+                font-style: Italic;
+
+                @include media-query(575px) {
+                    font-size: 14px;
+                    line-height: 125%;
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,10 @@
+---
+permalink: "robots.txt"
+eleventyExcludeFromCollections: true
+---
+User-agent: *
+Allow: /
+Disallow: /admin/
+{% if site.dominio %}
+Sitemap: {{ site.dominio }}/sitemap.xml
+{% endif %}

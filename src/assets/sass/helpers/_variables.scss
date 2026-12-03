@@ -30,23 +30,23 @@ $base-font-size: 18;
 $base-font: "Inter Tight"; // respaldo de Author
 $heading-font: "ClashDisplay"; // respaldo de Nura (fuente original de la plantilla). Al recibir licencia: cambiar esta línea + @font-face
 
-// color — tema OSCURO de la plantilla original, con la paleta Merkal como acentos
+// color — tema CLARO (decisión cerrada con el cliente en el brief v2), paleta Merkal
 // Paleta oficial: oliva #68611a · rojo óxido #8a2900 · canela #9d5117 · crema #fff3df
-$dark-gray: #444444; //
-$body-color: #c2b9aa;
+$dark-gray: #3d3910; // reutiliza el tono de $text-color (oliva profundo)
+$body-color: #3d3910; // oliva profundo
 $white: #fff; //
-$light: #5C5C5C;
+$light: #e3d3b4; // reutiliza el tono de $border-color
 $black: #000; //
-$small-black: #333333; //
+$small-black: #3d3910; // reutiliza el tono de $text-color
 
 $theme-primary-color: #9d5117; // canela — fondos de botones sólidos, badges .new, puntos decorativos
 $theme-primary-color-s2: #8a2900; // rojo óxido — hover/active de botones sólidos
-$theme-accent-text: #d4884a; // canela luminoso (contraste >= 4.7:1 sobre #1A1A1A y >= 5.3:1 sobre #0D0D0D) para texto de acento
-$body-bg-color: #0D0D0D; // fondo oscuro de la plantilla
-$section-bg-color: #121212; //
+$theme-accent-text: #9d5117; // canela — texto de acento sobre fondo crema (mismo tono que $theme-primary-color, con buen contraste sobre claro)
+$body-bg-color: #fff3df; // crema — fondo general
+$section-bg-color: #f7e8cf; // crema 4% más oscuro — franjas alternas
 $section-bg-color-s2: #68611a; // oliva de marca — bandas/detalles puntuales con texto $text-color-s2
-$card-bg-color: #1A1A1A; //
-$text-color: #c2b9aa; // crema atenuado cálido (10.0:1 sobre #0D0D0D)
+$card-bg-color: #ffffff; // tarjetas (+ borde $border-color)
+$text-color: #3d3910; // oliva profundo — párrafos
 $text-color-s2: #fff3df; // crema — texto sobre bandas oliva o canela/óxido
-$heading-color: #fff3df; // crema Merkal (17.7:1 sobre #0D0D0D)
-$border-color: #2A2A28; //
+$heading-color: #68611a; // oliva — títulos h1–h6
+$border-color: #e3d3b4; // bordes de inputs, separadores

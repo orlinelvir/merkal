@@ -126,12 +126,17 @@
 .wpo-cta-banda {
     margin: 40px 10px 30px;
     padding: 80px 30px;
-    background: linear-gradient(135deg, #1A1A1A 0%, #241912 100%);
+    background: linear-gradient(135deg, $section-bg-color-s2 0%, darken($section-bg-color-s2, 8%) 100%);
     border: 1px solid $border-color;
     border-radius: 24px;
 
     .wpo-section-title {
         margin-bottom: 28px;
+
+        span,
+        p {
+            color: $text-color-s2;
+        }
 
         p {
             margin: 0 auto;
@@ -140,7 +145,7 @@
 
     h2,
     h3 {
-        color: $heading-color;
+        color: $text-color-s2;
         margin-bottom: 16px;
     }
 }

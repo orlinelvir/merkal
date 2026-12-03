@@ -19,8 +19,8 @@
     height: 100%;
     display: flex;
     flex-direction: column;
-    justify-content: space-between;
-    gap: 18px;
+    justify-content: flex-start;
+    gap: 10px;
     transition: border-color 0.3s ease, transform 0.3s ease;
 
     &:hover {

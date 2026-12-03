@@ -47,7 +47,7 @@
 	border-radius: 24px;
 	padding: 13px 32px;
 	background: $theme-primary-color;
-	color: $heading-color;
+	color: $text-color-s2;
 	font-family: $heading-font;
 	font-weight: 600;
 	font-size: 15px;
@@ -64,6 +64,6 @@
 	&:focus,
 	&:active {
 		background-color: $theme-primary-color-s2;
-		color: $heading-color;
+		color: $text-color-s2;
 	}
 }

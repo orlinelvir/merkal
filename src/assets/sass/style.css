@@ -603,7 +603,7 @@ textarea:focus-visible,
 }
 .wpo-section-title p,
 .wpo-section-title-s2 p {
-  margin: 0;
+  margin: 0 auto;
   color: #3d3910;
   padding-top: 10px;
   font-weight: 400;
